@@ -34,11 +34,6 @@
     "366a5ccf11f5d57208fe454dcf8742287be296fe",
     "dfb8726af7d2549b3342f1b74cbc185b02fb8fc3",
     "nvidia ai:41d79a3d93d014c5",
-    "85610690682b8b1fa3e1af451a034eda90d65cfa",
-    "479e7dbfafc38939d38af9cc3a27e5f2d32dc044",
-    "c8a9d3a3948ee260503419fe425f5000daf39358",
-    "https://huggingface.co/blog/nvidia/kumo-tabular",
-    "https://huggingface.co/blog/MultiverseComputingCAI/getting-the-source-right-not-just-the-fact-source",
     "66c26dd8eb3c8cf25a769df1c1979dc7b8a86fa5",
     "nvidia ai:1880372921f81b20",
     "nvidia ai:85ece042a014833d",
@@ -747,11 +742,6 @@
     "cohere:82d1ca26320f413a"
   ],
   "seenAt": {
-    "85610690682b8b1fa3e1af451a034eda90d65cfa": "2026-09-29T17:33:52.346Z",
-    "479e7dbfafc38939d38af9cc3a27e5f2d32dc044": "2026-09-29T17:33:52.346Z",
-    "c8a9d3a3948ee260503419fe425f5000daf39358": "2026-09-29T17:33:52.346Z",
-    "https://huggingface.co/blog/nvidia/kumo-tabular": "2026-09-29T17:33:52.346Z",
-    "https://huggingface.co/blog/MultiverseComputingCAI/getting-the-source-right-not-just-the-fact-source": "2026-09-29T17:33:52.346Z",
     "66c26dd8eb3c8cf25a769df1c1979dc7b8a86fa5": "2026-09-29T21:48:36.244Z",
     "nvidia ai:1880372921f81b20": "2026-09-29T21:48:36.244Z",
     "nvidia ai:85ece042a014833d": "2026-09-29T21:48:36.244Z",
