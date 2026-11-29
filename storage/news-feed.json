@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "xai:17d1f2e71fcd19b0",
+      "title": "Using Grok Bot to detect and respond to incidents",
+      "summary": "IncidentWatch spots ticket spikes before internal alerts fire. IncidentSweep clears the related backlog in an approved batch.",
+      "link": "https://x.ai/news/incident-sweep",
+      "source": "xAI Blog",
+      "company": "xAI",
+      "publishedAt": null
+    },
+    {
       "id": "xai:f71d88029bf9681b",
       "title": "Memory in Grok Build",
       "summary": "Grok Build now carries conventions, decisions, and project facts from one session to the next. Notes are written in the background as you work and read back when you return to the project.",
@@ -1790,16 +1799,7 @@
       "source": "AWS Machine Learning Blog",
       "company": "AWS AI",
       "publishedAt": "2026-11-17T19:40:01.000Z"
-    },
-    {
-      "id": "cohere:f309271a54188407",
-      "title": "Ensemble Cohere Custom Healthcare Llm For Rcm",
-      "summary": "Ensemble Cohere Custom Healthcare Llm For Rcm",
-      "link": "https://cohere.com/blog/ensemble-cohere-custom-healthcare-llm-for-rcm",
-      "source": "Cohere Blog",
-      "company": "Cohere",
-      "publishedAt": "2026-11-17T00:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-11-28T20:43:16.851Z"
+  "updatedAt": "2026-11-29T01:50:01.349Z"
 }
