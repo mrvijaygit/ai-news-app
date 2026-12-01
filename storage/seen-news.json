@@ -34,8 +34,6 @@
     "366a5ccf11f5d57208fe454dcf8742287be296fe",
     "dfb8726af7d2549b3342f1b74cbc185b02fb8fc3",
     "nvidia ai:41d79a3d93d014c5",
-    "https://huggingface.co/blog/ServiceNow-AI/autosynthdata",
-    "xai:7f96b684a449083b",
     "https://openai.com/index/practical-guide-building-gpt-6",
     "2f2cd30ac2942c76cf89e1fbda1bc39b085e37cc",
     "f34004e8575c136497f5d3d9f5a7791f5549d448",
@@ -722,11 +720,10 @@
     "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
     "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
     "mistral ai:c9d639e715d7c2b5",
-    "https://openai.com/business/customer-stories/netomi-2026"
+    "https://openai.com/business/customer-stories/netomi-2026",
+    "mistral ai:42b633acc6d9e931"
   ],
   "seenAt": {
-    "https://huggingface.co/blog/ServiceNow-AI/autosynthdata": "2026-10-02T08:09:24.829Z",
-    "xai:7f96b684a449083b": "2026-10-02T08:09:24.829Z",
     "https://openai.com/index/practical-guide-building-gpt-6": "2026-10-02T20:18:39.883Z",
     "2f2cd30ac2942c76cf89e1fbda1bc39b085e37cc": "2026-10-02T20:18:39.883Z",
     "f34004e8575c136497f5d3d9f5a7791f5549d448": "2026-10-02T20:18:39.883Z",
@@ -1413,7 +1410,8 @@
     "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models": "2026-11-30T23:58:20.635Z",
     "https://blog.google/products-and-platforms/products/search/search-services-history-controls/": "2026-11-30T23:58:20.635Z",
     "mistral ai:c9d639e715d7c2b5": "2026-11-30T23:58:20.635Z",
-    "https://openai.com/business/customer-stories/netomi-2026": "2026-11-30T23:58:20.635Z"
+    "https://openai.com/business/customer-stories/netomi-2026": "2026-11-30T23:58:20.635Z",
+    "mistral ai:42b633acc6d9e931": "2026-12-01T15:16:07.356Z"
   },
-  "updatedAt": "2026-11-30T23:58:20.635Z"
+  "updatedAt": "2026-12-01T15:16:07.356Z"
 }
