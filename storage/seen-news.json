@@ -34,7 +34,6 @@
     "366a5ccf11f5d57208fe454dcf8742287be296fe",
     "dfb8726af7d2549b3342f1b74cbc185b02fb8fc3",
     "nvidia ai:41d79a3d93d014c5",
-    "https://huggingface.co/blog/microsoft/thinkingbox",
     "6f3957c3db7756d44ae371ed56bdd96fe96046a0",
     "mistral ai:f1d8a8627ddacb32",
     "mistral ai:8ac0bf5fe5331c20",
@@ -719,10 +718,21 @@
     "nvidia ai:baa77896014c3964",
     "nvidia ai:77f4267b10fd3b01",
     "nvidia ai:1370788461841f3d",
-    "https://huggingface.co/blog/allenai/dr-tulu2"
+    "https://huggingface.co/blog/allenai/dr-tulu2",
+    "https://huggingface.co/blog/allenai/molmo3",
+    "nvidia ai:dede58764b88498e",
+    "mistral ai:75adb5de4e9a0b85",
+    "https://huggingface.co/blog/qvac/visionpsy2-blog",
+    "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "nvidia ai:c700b2b888315e9c",
+    "nvidia ai:8ea92a0f1b9c0668",
+    "https://openai.com/index/expanding-our-salesforce-partnership",
+    "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "https://openai.com/business/customer-stories/momentic",
+    "perplexity ai:f5ed71f37d053b86",
+    "perplexity ai:9c487ea7a6034d5d"
   ],
   "seenAt": {
-    "https://huggingface.co/blog/microsoft/thinkingbox": "2026-10-04T02:21:42.680Z",
     "6f3957c3db7756d44ae371ed56bdd96fe96046a0": "2026-10-05T23:41:13.338Z",
     "mistral ai:f1d8a8627ddacb32": "2026-10-05T23:41:13.338Z",
     "mistral ai:8ac0bf5fe5331c20": "2026-10-05T23:41:13.338Z",
@@ -1407,7 +1417,19 @@
     "nvidia ai:baa77896014c3964": "2026-12-02T13:30:25.915Z",
     "nvidia ai:77f4267b10fd3b01": "2026-12-02T13:30:25.915Z",
     "nvidia ai:1370788461841f3d": "2026-12-02T13:30:25.915Z",
-    "https://huggingface.co/blog/allenai/dr-tulu2": "2026-12-02T13:30:25.915Z"
+    "https://huggingface.co/blog/allenai/dr-tulu2": "2026-12-02T13:30:25.915Z",
+    "https://huggingface.co/blog/allenai/molmo3": "2026-12-03T16:15:09.418Z",
+    "nvidia ai:dede58764b88498e": "2026-12-03T16:15:09.418Z",
+    "mistral ai:75adb5de4e9a0b85": "2026-12-03T16:15:09.418Z",
+    "https://huggingface.co/blog/qvac/visionpsy2-blog": "2026-12-03T16:15:09.418Z",
+    "https://openai.com/index/the-demand-for-frontier-intelligence": "2026-12-03T16:15:09.418Z",
+    "nvidia ai:c700b2b888315e9c": "2026-12-03T16:15:09.418Z",
+    "nvidia ai:8ea92a0f1b9c0668": "2026-12-03T16:15:09.418Z",
+    "https://openai.com/index/expanding-our-salesforce-partnership": "2026-12-03T16:15:09.418Z",
+    "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt": "2026-12-03T16:15:09.418Z",
+    "https://openai.com/business/customer-stories/momentic": "2026-12-03T16:15:09.418Z",
+    "perplexity ai:f5ed71f37d053b86": "2026-12-03T16:15:09.418Z",
+    "perplexity ai:9c487ea7a6034d5d": "2026-12-03T16:15:09.418Z"
   },
-  "updatedAt": "2026-12-02T13:30:25.915Z"
+  "updatedAt": "2026-12-03T16:15:09.418Z"
 }
