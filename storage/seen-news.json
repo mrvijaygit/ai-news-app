@@ -730,7 +730,16 @@
     "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
     "https://openai.com/business/customer-stories/momentic",
     "perplexity ai:f5ed71f37d053b86",
-    "perplexity ai:9c487ea7a6034d5d"
+    "perplexity ai:9c487ea7a6034d5d",
+    "mistral ai:4477da070123ea90",
+    "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "nvidia ai:553b253d6a86048e",
+    "nvidia ai:30f75f7f8137ce17",
+    "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+    "mistral ai:5939134496bd106f",
+    "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+    "perplexity ai:310307c09020d43a",
+    "perplexity ai:f485645c5c1bc15c"
   ],
   "seenAt": {
     "6f3957c3db7756d44ae371ed56bdd96fe96046a0": "2026-10-05T23:41:13.338Z",
@@ -1429,7 +1438,16 @@
     "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt": "2026-12-03T16:15:09.418Z",
     "https://openai.com/business/customer-stories/momentic": "2026-12-03T16:15:09.418Z",
     "perplexity ai:f5ed71f37d053b86": "2026-12-03T16:15:09.418Z",
-    "perplexity ai:9c487ea7a6034d5d": "2026-12-03T16:15:09.418Z"
+    "perplexity ai:9c487ea7a6034d5d": "2026-12-03T16:15:09.418Z",
+    "mistral ai:4477da070123ea90": "2026-12-04T09:04:45.051Z",
+    "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/": "2026-12-04T09:04:45.051Z",
+    "nvidia ai:553b253d6a86048e": "2026-12-04T09:04:45.051Z",
+    "nvidia ai:30f75f7f8137ce17": "2026-12-04T09:04:45.051Z",
+    "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/": "2026-12-04T09:04:45.051Z",
+    "mistral ai:5939134496bd106f": "2026-12-04T09:04:45.051Z",
+    "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/": "2026-12-04T09:04:45.051Z",
+    "perplexity ai:310307c09020d43a": "2026-12-04T09:04:45.051Z",
+    "perplexity ai:f485645c5c1bc15c": "2026-12-04T09:04:45.051Z"
   },
-  "updatedAt": "2026-12-03T16:15:09.418Z"
+  "updatedAt": "2026-12-04T09:04:45.051Z"
 }
