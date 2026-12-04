@@ -739,7 +739,13 @@
     "mistral ai:5939134496bd106f",
     "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
     "perplexity ai:310307c09020d43a",
-    "perplexity ai:f485645c5c1bc15c"
+    "perplexity ai:f485645c5c1bc15c",
+    "nvidia ai:1629663d243c13aa",
+    "https://openai.com/index/expanding-ai-access-california-government",
+    "nvidia ai:96ec0e696735ea1b",
+    "a8ccda9dcde055870b1edf09684bff2c25889d46",
+    "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "perplexity ai:ac5a4e40cd972da3"
   ],
   "seenAt": {
     "6f3957c3db7756d44ae371ed56bdd96fe96046a0": "2026-10-05T23:41:13.338Z",
@@ -1447,7 +1453,13 @@
     "mistral ai:5939134496bd106f": "2026-12-04T09:04:45.051Z",
     "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/": "2026-12-04T09:04:45.051Z",
     "perplexity ai:310307c09020d43a": "2026-12-04T09:04:45.051Z",
-    "perplexity ai:f485645c5c1bc15c": "2026-12-04T09:04:45.051Z"
+    "perplexity ai:f485645c5c1bc15c": "2026-12-04T09:04:45.051Z",
+    "nvidia ai:1629663d243c13aa": "2026-12-04T18:39:49.756Z",
+    "https://openai.com/index/expanding-ai-access-california-government": "2026-12-04T18:39:49.756Z",
+    "nvidia ai:96ec0e696735ea1b": "2026-12-04T18:39:49.756Z",
+    "a8ccda9dcde055870b1edf09684bff2c25889d46": "2026-12-04T18:39:49.756Z",
+    "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model": "2026-12-04T18:39:49.756Z",
+    "perplexity ai:ac5a4e40cd972da3": "2026-12-04T18:39:49.756Z"
   },
-  "updatedAt": "2026-12-04T09:04:45.051Z"
+  "updatedAt": "2026-12-04T18:39:49.756Z"
 }
