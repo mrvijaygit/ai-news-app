@@ -1,6 +1,204 @@
 {
   "items": [
     {
+      "id": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "source": "Google AI Blog",
+      "company": "Google AI / Gemini",
+      "publishedAt": "2026-12-07T18:00:00.000Z"
+    },
+    {
+      "id": "b32261c0e4a8ed13b4ab677b729d81e08a72c6fa",
+      "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+      "summary": "Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit PyTorch and Ray training jobs, deploy models, and diagnose...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+      "source": "AWS Machine Learning Blog",
+      "company": "AWS AI",
+      "publishedAt": "2026-12-07T21:20:42.000Z"
+    },
+    {
+      "id": "319054e5a0c32380b409107f25085884f4719102",
+      "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
+      "summary": "Conversational document agents re-download, re-extract, and re-invoke vision models on every follow-up question, even when the document has not changed. This post builds a multi-tiered cache on Amazon Bedrock AgentCore...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
+      "source": "AWS Machine Learning Blog",
+      "company": "AWS AI",
+      "publishedAt": "2026-12-07T17:08:31.000Z"
+    },
+    {
+      "id": "60780450b261857302b2dc51032043f98ec976f4",
+      "title": "Unify multi-service authentication for AI agents with AgentCore Gateway",
+      "summary": "If you build AI agents that reach multiple backend services, you juggle a different credential for each one. Amazon Bedrock AgentCore Gateway unifies them behind a single MCP endpoint using three outbound authentication...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+      "source": "AWS Machine Learning Blog",
+      "company": "AWS AI",
+      "publishedAt": "2026-12-07T16:54:18.000Z"
+    },
+    {
+      "id": "26dde239a5f54ca6487c1590a05ac852027f64a6",
+      "title": "How Commonwealth Bank of Australia built agentic data lineage",
+      "summary": "Commonwealth Bank of Australia and the AWS Generative AI Innovation Center built CommDataIQ, an agentic data lineage application on Amazon Bedrock AgentCore and Amazon Neptune Analytics. It answers natural-language...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/",
+      "source": "AWS Machine Learning Blog",
+      "company": "AWS AI",
+      "publishedAt": "2026-12-07T16:45:13.000Z"
+    },
+    {
+      "id": "a2f84c4fcc1765081a4a776cfc65db337d3ddf90",
+      "title": "Phoenix AWS Quick User Group gets hands-on with agentic AI",
+      "summary": "The Phoenix Area AWS Quick User Group met at the Amazon PHX12 office in Tempe, Arizona for a live, hands-on workshop. Attendees built agents, schedules, and workflows in AWS Quick, worked through the latest releases,...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/",
+      "source": "AWS Machine Learning Blog",
+      "company": "AWS AI",
+      "publishedAt": "2026-12-07T16:25:10.000Z"
+    },
+    {
+      "id": "80c4e429745e8b1f12d310464c12f0cea77fd2fd",
+      "title": "Bring dashboards, datasets, and agents into one AWS Quick conversation",
+      "summary": "Most organizations keep their numbers in vetted dashboards and governed datasets, yet users still have to know which one holds the answer. This post shows an architecture that brings dashboards, datasets, and agents...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/",
+      "source": "AWS Machine Learning Blog",
+      "company": "AWS AI",
+      "publishedAt": "2026-12-07T16:24:34.000Z"
+    },
+    {
+      "id": "95ba9b98f4dac57277a72b944637bc9ed69c370a",
+      "title": "Migrate your Microsoft Copilot agents to AWS Quick",
+      "summary": "If you have built agents in Microsoft Copilot, that investment doesn't have to be stranded when you move to AWS Quick. This post shows how to use the Agent To Quick Skill workflow to adapt a Copilot agent for AWS Quick:...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick/",
+      "source": "AWS Machine Learning Blog",
+      "company": "AWS AI",
+      "publishedAt": "2026-12-07T16:24:27.000Z"
+    },
+    {
+      "id": "dc2b633c13f785f79aeb459f245d5bc28e0f243f",
+      "title": "Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore",
+      "summary": "Learn how to enforce content safety on an agent and a tool behind an Amazon Bedrock AgentCore Gateway. With Policy in AgentCore and native Amazon Bedrock Guardrails, you evaluate requests and tool outputs at the gateway...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning Blog",
+      "company": "AWS AI",
+      "publishedAt": "2026-12-07T16:22:10.000Z"
+    },
+    {
+      "id": "172b5910a95762b6017715cb955c901e4f532c26",
+      "title": "Governed AI at scale: How CNX built Dwight on Amazon Bedrock",
+      "summary": "CNX Resources built governed enterprise AI on Amazon Bedrock with AWS Partner Pariveda. Its first workload, an assistant called Dwight, answers plain-language questions across 76 TB of documents and a Snowflake data...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock/",
+      "source": "AWS Machine Learning Blog",
+      "company": "AWS AI",
+      "publishedAt": "2026-12-07T16:20:15.000Z"
+    },
+    {
+      "id": "27d713db81c1c74c830c66a815a53a88000a3a5e",
+      "title": "How to use prompt caching for LLMs on Amazon SageMaker AI",
+      "summary": "Prompt caching is a property of the inference engine, not only a managed-API feature. This post shows how to turn on SGLang prefix caching for open-weight LLMs on Amazon SageMaker AI, and measures the...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai/",
+      "source": "AWS Machine Learning Blog",
+      "company": "AWS AI",
+      "publishedAt": "2026-12-07T16:19:03.000Z"
+    },
+    {
+      "id": "19cb2b8c945a7e086713d1bdbee5ff489072cb6a",
+      "title": "Governed AI access to file data with Nasuni and Amazon Bedrock AgentCore",
+      "summary": "Nasuni built AI Activate to give AI agents governed, permission-aware access to petabytes of enterprise file data. It uses Amazon Bedrock AgentCore to host Model Context Protocol (MCP) servers that enforce each file's...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning Blog",
+      "company": "AWS AI",
+      "publishedAt": "2026-12-07T16:16:39.000Z"
+    },
+    {
+      "id": "1178ee5fe31b747bb4b0d12f989476279d0c2ae8",
+      "title": "Optimize biomedical database agents on AgentCore with reinforcement learning",
+      "summary": "AWS and Phylo used Amazon Bedrock AgentCore and the AgentCore RL Toolkit to train two biomedical database agents with reinforcement learning, then exposed them as MCP tools for frontier agents. Reinforcement learning...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/",
+      "source": "AWS Machine Learning Blog",
+      "company": "AWS AI",
+      "publishedAt": "2026-12-07T16:15:32.000Z"
+    },
+    {
+      "id": "f39f93c80466984a67d2cb1882d428c5f7f97d6b",
+      "title": "Agentic OS: How AWS Quick runs and coordinates agents",
+      "summary": "AWS Quick runs its agents on an agentic OS: a deterministic coordinator over isolated workers and durable, append-only event-log sessions that keep long-running agents alive, crash-tolerant, and coordinated. This post...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/",
+      "source": "AWS Machine Learning Blog",
+      "company": "AWS AI",
+      "publishedAt": "2026-12-07T16:13:29.000Z"
+    },
+    {
+      "id": "6c8a36f8bf5bd62c61800bcae3847ef85fb08df6",
+      "title": "Foundation first: an agentic approach to foundation model development",
+      "summary": "Learn an agentic approach to foundation model development that begins with the system around the model instead of the model itself. Combine an existing model with your data, tools, and guardrails, prove business value...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/foundation-first-an-agentic-approach-to-foundation-model-development/",
+      "source": "AWS Machine Learning Blog",
+      "company": "AWS AI",
+      "publishedAt": "2026-12-07T16:12:16.000Z"
+    },
+    {
+      "id": "ebdb3fedba68fcd7dd763dc9dea6576f1263f151",
+      "title": "Build a governed generative AI inference solution on Amazon Bedrock",
+      "summary": "Platform and IT teams rolling out Claude, OpenAI, and open-weight models on Amazon Bedrock rebuild sign-in, model and Region policy, and usage tracking for every client. This post deploys a governed inference sample so...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock/",
+      "source": "AWS Machine Learning Blog",
+      "company": "AWS AI",
+      "publishedAt": "2026-12-07T16:10:22.000Z"
+    },
+    {
+      "id": "7ec3fbc69bbc2f1b4b6322d035a9249852e540c6",
+      "title": "Scale your existing agent CLI with AWS Batch and Amazon Bedrock",
+      "summary": "You built an agent CLI that works on a single item. This post shows how to run it unchanged across thousands of items by wrapping it in a container and running one container per work item on AWS Batch with AWS Fargate,...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/scale-your-existing-agent-cli-with-aws-batch-and-amazon-bedrock/",
+      "source": "AWS Machine Learning Blog",
+      "company": "AWS AI",
+      "publishedAt": "2026-12-07T16:07:56.000Z"
+    },
+    {
+      "id": "5c631daa80aa5606ba49efe4f3af252694516521",
+      "title": "How Telia scales team-owned AI agents on Amazon Bedrock AgentCore",
+      "summary": "Fewer than half of enterprise AI pilots reach production. Telia Play took the opposite route: each team builds and owns the agent for its domain, behind a shared orchestration layer, with identity verified at every hop...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning Blog",
+      "company": "AWS AI",
+      "publishedAt": "2026-12-07T16:04:49.000Z"
+    },
+    {
+      "id": "95ac3a776205bee5e573309aead519c5f66c0dc1",
+      "title": "How Carbon Arc builds data pipelines in hours with Amazon Bedrock AgentCore",
+      "summary": "Carbon Arc, a data-infrastructure startup, used Amazon Bedrock AgentCore to turn pipeline onboarding from a median of 59 days of hand-written code into a single automated run of about two and a half hours. Engineers now...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning Blog",
+      "company": "AWS AI",
+      "publishedAt": "2026-12-07T16:03:32.000Z"
+    },
+    {
+      "id": "cce8ac48669fa51fc9fad661eb93bafbafcc8e77",
+      "title": "Cross-agent semantic memory with Amazon Bedrock AgentCore",
+      "summary": "Learn how to architect cross-agent semantic memory with Amazon Bedrock AgentCore so your Sales, Support, and Recommendations agents share one continuously learning memory store without custom sync code. This post covers...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning Blog",
+      "company": "AWS AI",
+      "publishedAt": "2026-12-07T16:01:53.000Z"
+    },
+    {
+      "id": "perplexity ai:2c3a29433dbc06a4",
+      "title": "Ideas Dec 7, 2026 How Perplexity defends at machine speed How Perplexity uses agents to triage alerts, patch vulnerabili",
+      "summary": "Ideas Dec 7, 2026 How Perplexity defends at machine speed How Perplexity uses agents to triage alerts, patch vulnerabili",
+      "link": "https://www.perplexity.ai/hub/blog/how-perplexity-defends-at-machine-speed",
+      "source": "Perplexity Blog",
+      "company": "Perplexity AI",
+      "publishedAt": null
+    },
+    {
+      "id": "perplexity ai:ec61ff2836a145e3",
+      "title": "Dec 7, 2026 Deterministic AI: definitions, limits, and how close a model can get Explore what deterministic AI is, how i",
+      "summary": "Dec 7, 2026 Deterministic AI: definitions, limits, and how close a model can get Explore what deterministic AI is, how i",
+      "link": "https://www.perplexity.ai/hub/blog/deterministic-ai",
+      "source": "Perplexity Blog",
+      "company": "Perplexity AI",
+      "publishedAt": "2026-12-07T00:00:00.000Z"
+    },
+    {
       "id": "https://openai.com/index/expanding-ai-access-california-government",
       "title": "Expanding AI access for California’s public servants",
       "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
@@ -1601,205 +1799,7 @@
       "source": "xAI Blog",
       "company": "xAI",
       "publishedAt": null
-    },
-    {
-      "id": "xai:392dca10a759ab7c",
-      "title": "Introducing Build Mode",
-      "summary": "Create and share websites, apps, games, and interactive dashboards. Now in Early Beta for SuperGrok Heavy subscribers on grok.com, iOS, and Android.",
-      "link": "https://x.ai/news/grok-build-mode",
-      "source": "xAI Blog",
-      "company": "xAI",
-      "publishedAt": null
-    },
-    {
-      "id": "xai:aeb52aceb6679ea3",
-      "title": "Grok 4.5 in GitHub Copilot",
-      "summary": "Grok 4.5, our smartest coding model, is now available in GitHub Copilot.",
-      "link": "https://x.ai/news/grok-github-copilot",
-      "source": "xAI Blog",
-      "company": "xAI",
-      "publishedAt": null
-    },
-    {
-      "id": "xai:5814f5ea763c956b",
-      "title": "Grok in Google Workspace",
-      "summary": "Use the Grok add-on for Google Workspace to work directly in Sheets, Slides, and Docs.",
-      "link": "https://x.ai/news/introducing-google-workspace-addon",
-      "source": "xAI Blog",
-      "company": "xAI",
-      "publishedAt": null
-    },
-    {
-      "id": "xai:24ade0b14d4bf922",
-      "title": "Workflows in Grok Build",
-      "summary": "Grok Build can now write and run workflows: orchestration scripts that fan a task out across hundreds of parallel agents, verify the results, and report back in one background run.",
-      "link": "https://x.ai/news/workflows",
-      "source": "xAI Blog",
-      "company": "xAI",
-      "publishedAt": null
-    },
-    {
-      "id": "xai:ea7ad631cd2df309",
-      "title": "Introducing /goal",
-      "summary": "Use /goal for long-running autonomous task execution in Grok Build.",
-      "link": "https://x.ai/news/introducing-goal",
-      "source": "xAI Blog",
-      "company": "xAI",
-      "publishedAt": null
-    },
-    {
-      "id": "xai:950769d2f630ca6f",
-      "title": "Grok on Databricks",
-      "summary": "Grok models are now available on Databricks Agent Bricks.",
-      "link": "https://x.ai/news/grok-databricks",
-      "source": "xAI Blog",
-      "company": "xAI",
-      "publishedAt": null
-    },
-    {
-      "id": "xai:000376eced0f7685",
-      "title": "Grok on Amazon Bedrock",
-      "summary": "Grok models are now available via Amazon Bedrock.",
-      "link": "https://x.ai/news/grok-amazon-bedrock",
-      "source": "xAI Blog",
-      "company": "xAI",
-      "publishedAt": null
-    },
-    {
-      "id": "bc37888f62d641a4c4d60233598cdb1fdb44d420",
-      "title": "Full Fine-Tuning (FFT) on SageMaker AI Serverless Model Customization",
-      "summary": "Amazon SageMaker AI Serverless Model Customization now supports Full Fine-Tuning (FFT). This post explores when FFT outperforms LoRA across key benchmarks, examines the spectral properties of model weight matrices...",
-      "link": "https://aws.amazon.com/blogs/machine-learning/full-fine-tuning-fft-on-sagemaker-ai-serverless-model-customization/",
-      "source": "AWS Machine Learning Blog",
-      "company": "AWS AI",
-      "publishedAt": "2026-11-19T00:15:58.000Z"
-    },
-    {
-      "id": "7561fc3d330a372ef121d07f7930d0f64fd7d3eb",
-      "title": "Exa boosts embedding throughput by 50% to index billions of documents on AWS AI chips",
-      "summary": "Exa's neural search engine is backed by an in-house vector database, so the unit economics of embedding tens of billions of web documents drive the business. This post shares how Exa optimized embedding inference on AWS...",
-      "link": "https://aws.amazon.com/blogs/machine-learning/exa-boosts-embedding-throughput-by-50-to-index-billions-of-documents-on-aws-ai-chips/",
-      "source": "AWS Machine Learning Blog",
-      "company": "AWS AI",
-      "publishedAt": "2026-11-18T23:58:22.000Z"
-    },
-    {
-      "id": "f425cf3fa0c23388415ee5b2e7e465135fd29761",
-      "title": "Introducing workload recovery and expanded infrastructure checks on Amazon SageMaker HyperPod",
-      "summary": "Large training jobs can stall or compute wrong results even when every node looks healthy. Amazon SageMaker HyperPod now adds workload recovery and expanded infrastructure checks that catch these failures sooner and...",
-      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-workload-recovery-and-expanded-infrastructure-checks-on-amazon-sagemaker-hyperpod/",
-      "source": "AWS Machine Learning Blog",
-      "company": "AWS AI",
-      "publishedAt": "2026-11-18T23:03:29.000Z"
-    },
-    {
-      "id": "179a030b28535518f068b87e596fbaedc2dd8926",
-      "title": "Introducing the Amazon SageMaker JumpStart Model Leaderboard",
-      "summary": "The Amazon SageMaker JumpStart Model Leaderboard compares 70+ foundation models side by side on quality, speed, and cost, directly in SageMaker Studio. Learn what the leaderboard shows, how AWS benchmarks models, and...",
-      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-sagemaker-jumpstart-model-leaderboard/",
-      "source": "AWS Machine Learning Blog",
-      "company": "AWS AI",
-      "publishedAt": "2026-11-18T22:31:04.000Z"
-    },
-    {
-      "id": "894cf5f974d052ae129273f3503e15ca222b6c15",
-      "title": "How Airbnb uses cost per task to operate coding agents on Amazon Bedrock",
-      "summary": "Airbnb runs evals on real engineering tasks and uses Amazon Bedrock observability to choose models for its coding agents and control production costs. This post shows how cost per task guides model selection, why...",
-      "link": "https://aws.amazon.com/blogs/machine-learning/how-airbnb-uses-cost-per-task-to-operate-coding-agents-on-amazon-bedrock/",
-      "source": "AWS Machine Learning Blog",
-      "company": "AWS AI",
-      "publishedAt": "2026-11-18T21:48:19.000Z"
-    },
-    {
-      "id": "d20511fee78e1f57a74037658f9e257e5926dda8",
-      "title": "Design responsible AI controls for Amazon Aurora PostgreSQL",
-      "summary": "Learn how to make RAG chatbot answers traceable with Amazon Aurora PostgreSQL, pgvector, and Amazon Bedrock Guardrails, logging sources, scores, and guardrail traces in SQL.",
-      "link": "https://aws.amazon.com/blogs/machine-learning/design-responsible-ai-controls-for-amazon-aurora-postgresql/",
-      "source": "AWS Machine Learning Blog",
-      "company": "AWS AI",
-      "publishedAt": "2026-11-18T21:38:22.000Z"
-    },
-    {
-      "id": "8ef977d6239789a84140a268afc45f39deb45964",
-      "title": "Private certificate authority support in Amazon Bedrock AgentCore Identity",
-      "summary": "Amazon Bedrock AgentCore Identity now supports private certificate authorities (CAs), so your agents can connect to self-hosted identity providers that use a private CA. This post shows how to issue an IdP certificate...",
-      "link": "https://aws.amazon.com/blogs/machine-learning/private-certificate-authority-support-in-amazon-bedrock-agentcore-identity/",
-      "source": "AWS Machine Learning Blog",
-      "company": "AWS AI",
-      "publishedAt": "2026-11-18T20:53:41.000Z"
-    },
-    {
-      "id": "7e7d4a1108fa4b94b6ebe717fe2571f43d60e459",
-      "title": "How Salesforce is advancing global-scale model serving with cross-Region inference routing in Amazon SageMaker AI",
-      "summary": "Learn how Salesforce uses the cross-Region inference router in Amazon SageMaker AI to turn fragmented Regional capacity into reliable model serving. Salesforce adds capacity securely across Regions and accounts while...",
-      "link": "https://aws.amazon.com/blogs/machine-learning/how-salesforce-is-advancing-global-scale-model-serving-with-cross-region-inference-routing-in-amazon-sagemaker-ai/",
-      "source": "AWS Machine Learning Blog",
-      "company": "AWS AI",
-      "publishedAt": "2026-11-18T20:13:18.000Z"
-    },
-    {
-      "id": "perplexity ai:7ef68f6c6f3383f1",
-      "title": "Nov 18, 2026 Work with teammates on mobile with voice mode Perplexity Max subscribers can call teammates to assign tasks",
-      "summary": "Nov 18, 2026 Work with teammates on mobile with voice mode Perplexity Max subscribers can call teammates to assign tasks",
-      "link": "https://www.perplexity.ai/hub/blog/work-with-teammates-on-mobile-with-voice-mode",
-      "source": "Perplexity Blog",
-      "company": "Perplexity AI",
-      "publishedAt": "2026-11-18T00:00:00.000Z"
-    },
-    {
-      "id": "https://openai.com/index/advancing-chip-design-with-our-models",
-      "title": "Advancing chip design with OpenAI models",
-      "summary": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.",
-      "link": "https://openai.com/index/advancing-chip-design-with-our-models",
-      "source": "OpenAI News",
-      "company": "OpenAI",
-      "publishedAt": "2026-11-18T00:00:00.000Z"
-    },
-    {
-      "id": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
-      "title": "The Gemini app is now available on lower-memory Android devices.",
-      "summary": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.",
-      "link": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
-      "source": "Google AI Blog",
-      "company": "Google AI / Gemini",
-      "publishedAt": "2026-11-18T17:00:00.000Z"
-    },
-    {
-      "id": "xai:764b42fb7740a988",
-      "title": "Introducing Grok 4.5",
-      "summary": "Grok 4.5 is SpaceXSI's smartest model built for coding, agentic tasks, and knowledge work.",
-      "link": "https://x.ai/news/grok-4-5",
-      "source": "xAI Blog",
-      "company": "xAI",
-      "publishedAt": null
-    },
-    {
-      "id": "xai:ab219090a4ec5ef2",
-      "title": "Grok Imagine Video 1.5",
-      "summary": "Improved quality at even faster speeds.",
-      "link": "https://x.ai/news/grok-imagine-video-1-5",
-      "source": "xAI Blog",
-      "company": "xAI",
-      "publishedAt": null
-    },
-    {
-      "id": "xai:4126c5521b9e1336",
-      "title": "Composer 2.5",
-      "summary": "Composer 2.5 is now available in Grok Build. Try it from the /models menu.",
-      "link": "https://x.ai/news/composer-2-5",
-      "source": "xAI Blog",
-      "company": "xAI",
-      "publishedAt": null
-    },
-    {
-      "id": "xai:ae67cdc2e5ac21a4",
-      "title": "Grok Build 0.1 on API",
-      "summary": "Grok Build 0.1, our fastest coding model, is now available via the xAI API in public beta.",
-      "link": "https://x.ai/news/grok-build-0-1",
-      "source": "xAI Blog",
-      "company": "xAI",
-      "publishedAt": null
     }
   ],
-  "updatedAt": "2026-12-04T18:39:49.757Z"
+  "updatedAt": "2026-12-07T23:32:29.423Z"
 }
