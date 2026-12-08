@@ -1,6 +1,141 @@
 {
   "items": [
     {
+      "id": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "source": "OpenAI News",
+      "company": "OpenAI",
+      "publishedAt": "2026-12-08T08:00:00.000Z"
+    },
+    {
+      "id": "https://openai.com/index/millennium-expands-openai-access",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "link": "https://openai.com/index/millennium-expands-openai-access",
+      "source": "OpenAI News",
+      "company": "OpenAI",
+      "publishedAt": "2026-12-08T05:00:00.000Z"
+    },
+    {
+      "id": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+      "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "source": "Google AI Blog",
+      "company": "Google AI / Gemini",
+      "publishedAt": "2026-12-08T17:00:00.000Z"
+    },
+    {
+      "id": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "source": "Google AI Blog",
+      "company": "Google AI / Gemini",
+      "publishedAt": "2026-12-08T17:00:00.000Z"
+    },
+    {
+      "id": "420afc335a9f1c87c758ce88561028b50c671543",
+      "title": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
+      "summary": "World models demand real-time inference, making latency a product constraint. Learn how Odyssey, working with AWS Forward Deployed Engineering, closed the performance gap migrating real-time world model inference from...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/",
+      "source": "AWS Machine Learning Blog",
+      "company": "AWS AI",
+      "publishedAt": "2026-12-08T21:36:23.000Z"
+    },
+    {
+      "id": "0cad12dbfdbde052a1fe6c3fe697949bdecae427",
+      "title": "Get transcripts in seconds with the new Amazon Transcribe synchronous API",
+      "summary": "Amazon Transcribe now offers a synchronous transcription API, TranscribeAudio. Send a complete audio file in one request and get the full transcript back in a single response within seconds, with batch-level accuracy...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/",
+      "source": "AWS Machine Learning Blog",
+      "company": "AWS AI",
+      "publishedAt": "2026-12-08T21:31:51.000Z"
+    },
+    {
+      "id": "857c48cc23def3485f34898c729488b3af43a25a",
+      "title": "How CentralSquare builds and tests software with AI-driven development",
+      "summary": "CentralSquare Technologies applied the AI-Driven Development Lifecycle across five hands-on AWS workshops, using Kiro and Claude Code with Anthropic Claude models on Amazon Bedrock. Learn the practices their engineering...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/",
+      "source": "AWS Machine Learning Blog",
+      "company": "AWS AI",
+      "publishedAt": "2026-12-08T19:52:51.000Z"
+    },
+    {
+      "id": "e68672baaaa6ac08c197a2d0f9929c1932d6b85d",
+      "title": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
+      "summary": "Strands Box now runs on Amazon Bedrock AgentCore, so you can run your agent in the same policy-governed sandbox locally and in production. This post walks through building an agent with the AgentCore CLI, testing it...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/",
+      "source": "AWS Machine Learning Blog",
+      "company": "AWS AI",
+      "publishedAt": "2026-12-08T19:17:05.000Z"
+    },
+    {
+      "id": "nvidia ai:c9a50e13ff4a9edb",
+      "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
+      "summary": "Before assigning a workload to a GPU node or returning a repaired node to service, it’s essential to evaluate the node’s health. A single unhealthy node can... Before assigning a workload to a GPU node or returning a...",
+      "link": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/",
+      "source": "NVIDIA Technical Blog",
+      "company": "NVIDIA AI",
+      "publishedAt": "2026-12-08T18:23:01.000Z"
+    },
+    {
+      "id": "nvidia ai:394b36b7d133ce16",
+      "title": "Reduce Reference Bias and Improve Splice Junction Detection with NVIDIA Parabricks and DeepSAP",
+      "summary": "Precision medicine is grounded in understanding how unique genetic signatures can change in individuals. These changes can occur throughout the central dogma.... Precision medicine is grounded in understanding how...",
+      "link": "https://developer.nvidia.com/blog/reduce-reference-bias-and-improve-splice-junction-detection-with-nvidia-parabricks-and-deepsap/",
+      "source": "NVIDIA Technical Blog",
+      "company": "NVIDIA AI",
+      "publishedAt": "2026-12-08T17:24:54.000Z"
+    },
+    {
+      "id": "nvidia ai:eaf4a7a6e00007b7",
+      "title": "Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
+      "summary": "Long-running coding tasks require an agent to work across source files, consult documentation, and repeatedly edit and test its changes. Serving many of these... Long-running coding tasks require an agent to work across...",
+      "link": "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/",
+      "source": "NVIDIA Technical Blog",
+      "company": "NVIDIA AI",
+      "publishedAt": "2026-12-08T15:33:42.000Z"
+    },
+    {
+      "id": "https://huggingface.co/blog/allenai/specter3",
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "summary": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "link": "https://huggingface.co/blog/allenai/specter3",
+      "source": "Hugging Face Blog",
+      "company": "Hugging Face",
+      "publishedAt": "2026-12-08T20:06:21.000Z"
+    },
+    {
+      "id": "cohere:3a4096f1dbe0e1d6",
+      "title": "How Coheres Ai Helps Lemy Support Frontline Workers",
+      "summary": "How Coheres Ai Helps Lemy Support Frontline Workers",
+      "link": "https://cohere.com/blog/how-coheres-ai-helps-lemy-support-frontline-workers",
+      "source": "Cohere Blog",
+      "company": "Cohere",
+      "publishedAt": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "id": "perplexity ai:eaa7d77d1465a552",
+      "title": "News Dec 8, 2026 Always-on defense with Perplexity Teammates Security Teammates investigate alerts, draft containment pl",
+      "summary": "News Dec 8, 2026 Always-on defense with Perplexity Teammates Security Teammates investigate alerts, draft containment pl",
+      "link": "https://www.perplexity.ai/hub/blog/always-on-defense-with-perplexity-teammates",
+      "source": "Perplexity Blog",
+      "company": "Perplexity AI",
+      "publishedAt": null
+    },
+    {
+      "id": "perplexity ai:5e10fe5011a60119",
+      "title": "Dec 7, 2026 Pre-built teammates get work started faster Perplexity's pre-built Teammates include workflows, schedules, a",
+      "summary": "Dec 7, 2026 Pre-built teammates get work started faster Perplexity's pre-built Teammates include workflows, schedules, a",
+      "link": "https://www.perplexity.ai/hub/blog/pre-built-teammates-get-work-started-faster",
+      "source": "Perplexity Blog",
+      "company": "Perplexity AI",
+      "publishedAt": "2026-12-07T00:00:00.000Z"
+    },
+    {
       "id": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
       "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
       "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
@@ -1664,142 +1799,7 @@
       "source": "AWS Machine Learning Blog",
       "company": "AWS AI",
       "publishedAt": "2026-11-19T18:26:22.000Z"
-    },
-    {
-      "id": "64eb7c5f6286bb53ae673651e85ab1d1e8321eda",
-      "title": "Protect agent tool calls with Skyflow and Amazon Bedrock AgentCore Gateway",
-      "summary": "Learn how Skyflow and Amazon Bedrock AgentCore Gateway keep sensitive data out of the tools your AI agents call. Added as a gateway interceptor, Skyflow de-identifies data before any tool, model, or log sees it, and...",
-      "link": "https://aws.amazon.com/blogs/machine-learning/protect-agent-tool-calls-with-skyflow-and-amazon-bedrock-agentcore-gateway/",
-      "source": "AWS Machine Learning Blog",
-      "company": "AWS AI",
-      "publishedAt": "2026-11-19T18:14:36.000Z"
-    },
-    {
-      "id": "4afdc62a132ff7a5a863c90bf1e3a0498e43a530",
-      "title": "PolyAI Dialog-RSN-1 is now on Amazon SageMaker JumpStart",
-      "summary": "PolyAI Dialog-RSN-1, a reasoning model built for real-time complex dialog, is available today on AWS Marketplace and Amazon SageMaker JumpStart. Discover it, evaluate it on your own data, and deploy it to a secure...",
-      "link": "https://aws.amazon.com/blogs/machine-learning/polyai-dialog-rsn-1-is-now-on-amazon-sagemaker-jumpstart/",
-      "source": "AWS Machine Learning Blog",
-      "company": "AWS AI",
-      "publishedAt": "2026-11-19T17:28:47.000Z"
-    },
-    {
-      "id": "08fb4e238d4eba4747871a78311b05e8f79a2286",
-      "title": "Introducing enhanced infrastructure observability in Amazon SageMaker HyperPod",
-      "summary": "Amazon SageMaker HyperPod now offers enhanced observability to help you diagnose GPU training issues faster. It brings together diagnostic and profiling capabilities for training workloads on both Amazon EKS and Slurm...",
-      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-enhanced-observability-in-amazon-sagemaker-hyperpod-to-diagnose-gpu-training-issues/",
-      "source": "AWS Machine Learning Blog",
-      "company": "AWS AI",
-      "publishedAt": "2026-11-19T16:41:35.000Z"
-    },
-    {
-      "id": "7ff456a5559d031d63256bbaa7bf27e4940bf666",
-      "title": "Using NVIDIA Run:ai GPU Fractioning on Amazon EKS",
-      "summary": "Learn how to run two memory-bounded Kubernetes Pods on a single NVIDIA A10G GPU using open-source NVIDIA Run:ai GPU Fractioning on Amazon EKS. This walkthrough builds a custom Amazon Linux 2023 image, installs KAI...",
-      "link": "https://aws.amazon.com/blogs/machine-learning/using-nvidia-runai-gpu-fractioning-on-amazon-eks/",
-      "source": "AWS Machine Learning Blog",
-      "company": "AWS AI",
-      "publishedAt": "2026-11-19T16:13:51.000Z"
-    },
-    {
-      "id": "nvidia ai:abf7ce0a7d700611",
-      "title": "Build Tool-Calling Parsers in Rust with AI Agents",
-      "summary": "A tool call can arrive in pieces, an argument can be cut short, or model-specific markup can leak into the answer. A frontend parser turns that output, received... A tool call can arrive in pieces, an argument can be...",
-      "link": "https://developer.nvidia.com/blog/build-tool-calling-parsers-in-rust-with-ai-agents/",
-      "source": "NVIDIA Technical Blog",
-      "company": "NVIDIA AI",
-      "publishedAt": "2026-11-19T16:30:46.000Z"
-    },
-    {
-      "id": "xai:f699e03b20cea950",
-      "title": "Introducing Grok Bot 1.0",
-      "summary": "Nov 11, 2026",
-      "link": "https://x.ai/news/grok-bot-1-0",
-      "source": "xAI Blog",
-      "company": "xAI",
-      "publishedAt": null
-    },
-    {
-      "id": "xai:56410469519f91d2",
-      "title": "Grok 4.6 in GitHub Copilot",
-      "summary": "Grok 4.6, our latest coding model, is now available in GitHub Copilot.",
-      "link": "https://x.ai/news/grok-4-6-github-copilot",
-      "source": "xAI Blog",
-      "company": "xAI",
-      "publishedAt": null
-    },
-    {
-      "id": "https://openai.com/index/research-acceleration-jagged-frontier",
-      "title": "Research acceleration: The jagged frontier",
-      "summary": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.",
-      "link": "https://openai.com/index/research-acceleration-jagged-frontier",
-      "source": "OpenAI News",
-      "company": "OpenAI",
-      "publishedAt": "2026-11-18T08:00:00.000Z"
-    },
-    {
-      "id": "https://openai.com/business/customer-stories/sumitomo-life",
-      "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-      "summary": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption.",
-      "link": "https://openai.com/business/customer-stories/sumitomo-life",
-      "source": "OpenAI News",
-      "company": "OpenAI",
-      "publishedAt": "2026-11-18T08:00:00.000Z"
-    },
-    {
-      "id": "https://openai.com/index/managing-frontier-ai-risk",
-      "title": "Managing frontier AI risk: From training to deployment",
-      "summary": "OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring.",
-      "link": "https://openai.com/index/managing-frontier-ai-risk",
-      "source": "OpenAI News",
-      "company": "OpenAI",
-      "publishedAt": "2026-11-18T06:00:00.000Z"
-    },
-    {
-      "id": "xai:d14f086860d8757d",
-      "title": "Introducing Grok Voice 3.0",
-      "summary": "The world’s most intelligent voice model.",
-      "link": "https://x.ai/news/grok-voice-3",
-      "source": "xAI Blog",
-      "company": "xAI",
-      "publishedAt": null
-    },
-    {
-      "id": "xai:6e55d5bdb3ee3ce4",
-      "title": "Introducing Grok Voice Transcribe 2.0",
-      "summary": "Announcing SpaceXSI's newest speech-to-text model, with unparalleled accuracy and cost effectiveness.",
-      "link": "https://x.ai/news/grok-voice-transcribe-2",
-      "source": "xAI Blog",
-      "company": "xAI",
-      "publishedAt": null
-    },
-    {
-      "id": "xai:16c4cffc8f18376e",
-      "title": "Grok Bot now works with X",
-      "summary": "Grok Bot now has a tighter integration with X.",
-      "link": "https://x.ai/news/grok-bot-and-x",
-      "source": "xAI Blog",
-      "company": "xAI",
-      "publishedAt": null
-    },
-    {
-      "id": "xai:4ea5ad07a0d56f40",
-      "title": "Introducing Grok 4.6",
-      "summary": "Grok 4.6 builds on Grok 4.5 with a particular focus on long-running agents and more ambitious interactive and visual work.",
-      "link": "https://x.ai/news/grok-4-6",
-      "source": "xAI Blog",
-      "company": "xAI",
-      "publishedAt": null
-    },
-    {
-      "id": "xai:f4eca61a7bbcb22c",
-      "title": "Introducing Grok Voice 2.0",
-      "summary": "Introducing our most capable speech-to-speech voice model.",
-      "link": "https://x.ai/news/grok-voice-think-fast-2",
-      "source": "xAI Blog",
-      "company": "xAI",
-      "publishedAt": null
     }
   ],
-  "updatedAt": "2026-12-07T23:32:29.423Z"
+  "updatedAt": "2026-12-08T21:43:05.326Z"
 }
