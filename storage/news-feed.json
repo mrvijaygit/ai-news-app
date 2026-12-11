@@ -1,6 +1,33 @@
 {
   "items": [
     {
+      "id": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "title": "Introducing GPT‑6.3 Astra",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI News",
+      "company": "OpenAI",
+      "publishedAt": "2026-12-11T19:00:00.000Z"
+    },
+    {
+      "id": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": "OpenAI News",
+      "company": "OpenAI",
+      "publishedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "4183c18dd958b3ac19109fa4bc1ac709ee30d22c",
+      "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+      "summary": "Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+      "source": "AWS Machine Learning Blog",
+      "company": "AWS AI",
+      "publishedAt": "2026-12-11T16:12:47.000Z"
+    },
+    {
       "id": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
       "title": "Reconstructing molecular structures with AI",
       "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
@@ -1772,34 +1799,7 @@
       "source": "AWS Machine Learning Blog",
       "company": "AWS AI",
       "publishedAt": "2026-11-21T01:06:42.000Z"
-    },
-    {
-      "id": "https://openai.com/index/combatting-adversarial-distillation",
-      "title": "Combatting adversarial distillation",
-      "summary": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
-      "link": "https://openai.com/index/combatting-adversarial-distillation",
-      "source": "OpenAI News",
-      "company": "OpenAI",
-      "publishedAt": "2026-11-20T10:00:00.000Z"
-    },
-    {
-      "id": "https://openai.com/business/customer-stories/hebbia",
-      "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
-      "summary": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
-      "link": "https://openai.com/business/customer-stories/hebbia",
-      "source": "OpenAI News",
-      "company": "OpenAI",
-      "publishedAt": "2026-11-20T00:00:00.000Z"
-    },
-    {
-      "id": "https://openai.com/index/introducing-medchembench",
-      "title": "Can AI help scientists identify promising drug candidates?",
-      "summary": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
-      "link": "https://openai.com/index/introducing-medchembench",
-      "source": "OpenAI News",
-      "company": "OpenAI",
-      "publishedAt": "2026-11-20T00:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-11T04:06:06.326Z"
+  "updatedAt": "2026-12-11T21:40:54.963Z"
 }
