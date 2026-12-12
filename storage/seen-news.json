@@ -34,10 +34,6 @@
     "366a5ccf11f5d57208fe454dcf8742287be296fe",
     "dfb8726af7d2549b3342f1b74cbc185b02fb8fc3",
     "nvidia ai:41d79a3d93d014c5",
-    "e20b8171cff84e878ab96622856dfe3f22a41ff0",
-    "xai:8202d17660c6b5b4",
-    "perplexity ai:7e60d6ae07225569",
-    "xai:f71d88029bf9681b",
     "96270fda2506ac4609e9172e331312d358ae21d1",
     "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b",
     "ab143ebe8db2864cd1a1dc85aca1d8077f428d42",
@@ -720,13 +716,11 @@
     "perplexity ai:166add2f68a01d06",
     "https://openai.com/index/introducing-gpt-6-3-astra",
     "4183c18dd958b3ac19109fa4bc1ac709ee30d22c",
-    "https://openai.com/business/customer-stories/mozilla-firefox-security"
+    "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "nvidia ai:6179a9f07e880adf",
+    "mistral ai:c10656ca6144b88c"
   ],
   "seenAt": {
-    "e20b8171cff84e878ab96622856dfe3f22a41ff0": "2026-10-12T23:27:18.415Z",
-    "xai:8202d17660c6b5b4": "2026-10-12T23:27:18.415Z",
-    "perplexity ai:7e60d6ae07225569": "2026-10-12T23:27:18.415Z",
-    "xai:f71d88029bf9681b": "2026-10-12T23:27:18.415Z",
     "96270fda2506ac4609e9172e331312d358ae21d1": "2026-10-13T20:02:57.664Z",
     "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b": "2026-10-13T20:02:57.664Z",
     "ab143ebe8db2864cd1a1dc85aca1d8077f428d42": "2026-10-13T20:02:57.664Z",
@@ -1409,7 +1403,9 @@
     "perplexity ai:166add2f68a01d06": "2026-12-11T04:06:06.324Z",
     "https://openai.com/index/introducing-gpt-6-3-astra": "2026-12-11T21:40:54.961Z",
     "4183c18dd958b3ac19109fa4bc1ac709ee30d22c": "2026-12-11T21:40:54.961Z",
-    "https://openai.com/business/customer-stories/mozilla-firefox-security": "2026-12-11T21:40:54.961Z"
+    "https://openai.com/business/customer-stories/mozilla-firefox-security": "2026-12-11T21:40:54.961Z",
+    "nvidia ai:6179a9f07e880adf": "2026-12-12T11:41:25.762Z",
+    "mistral ai:c10656ca6144b88c": "2026-12-12T11:41:25.762Z"
   },
-  "updatedAt": "2026-12-11T21:40:54.961Z"
+  "updatedAt": "2026-12-12T11:41:25.762Z"
 }

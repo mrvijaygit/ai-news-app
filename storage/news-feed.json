@@ -1,6 +1,24 @@
 {
   "items": [
     {
+      "id": "mistral ai:c10656ca6144b88c",
+      "title": "About Mistral Ai/",
+      "summary": "About Mistral Ai/",
+      "link": "https://mistral.ai/news/about-mistral-ai/",
+      "source": "Mistral AI News",
+      "company": "Mistral AI",
+      "publishedAt": "2026-12-11T20:55:39.947Z"
+    },
+    {
+      "id": "nvidia ai:6179a9f07e880adf",
+      "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
+      "summary": "Third-party AI agents have opened a new channel for retailers to reach shoppers. But because those agents sit between the retailer and the shopper, a... Third-party AI agents have opened a new channel for retailers to...",
+      "link": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/",
+      "source": "NVIDIA Technical Blog",
+      "company": "NVIDIA AI",
+      "publishedAt": "2026-12-11T22:35:56.000Z"
+    },
+    {
       "id": "https://openai.com/index/introducing-gpt-6-3-astra",
       "title": "Introducing GPT‑6.3 Astra",
       "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
@@ -1781,25 +1799,7 @@
       "source": "xAI Blog",
       "company": "xAI",
       "publishedAt": null
-    },
-    {
-      "id": "xai:337b3f5c095a2baa",
-      "title": "Grok Build Plugin Marketplace",
-      "summary": "Launching the built-in plugin marketplace for Grok Build.",
-      "link": "https://x.ai/news/grok-plugin-marketplace",
-      "source": "xAI Blog",
-      "company": "xAI",
-      "publishedAt": null
-    },
-    {
-      "id": "02c52259bc83b8aa57b8410eb8c813a22ed5fd28",
-      "title": "New in AWS Quick: More capable flows, an updated web experience, and agents that work together",
-      "summary": "AWS Quick is the AI workspace built only for work. Today we're releasing updates that help your team get more done: build and run business-process flows in chat, triage your day in the updated web app, get more complete...",
-      "link": "https://aws.amazon.com/blogs/machine-learning/new-in-aws-quick-more-capable-flows-an-updated-web-experience-and-agents-that-work-together/",
-      "source": "AWS Machine Learning Blog",
-      "company": "AWS AI",
-      "publishedAt": "2026-11-21T01:06:42.000Z"
     }
   ],
-  "updatedAt": "2026-12-11T21:40:54.963Z"
+  "updatedAt": "2026-12-12T11:41:25.764Z"
 }
