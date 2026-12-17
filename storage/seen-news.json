@@ -34,7 +34,6 @@
     "366a5ccf11f5d57208fe454dcf8742287be296fe",
     "dfb8726af7d2549b3342f1b74cbc185b02fb8fc3",
     "nvidia ai:41d79a3d93d014c5",
-    "xai:a12dd6a66dd51433",
     "nvidia ai:763d8f029a51a497",
     "09c6ed66cdab4e2162f30a6ad1493b4fd9f71589",
     "0b1e8b84bdaaccec8fd8f6adeda3c1b7cbd14074",
@@ -702,10 +701,22 @@
     "34104385af1790c267bfef0e8ba36acc2725abf0",
     "5c252f5b614833f1c4ac606264aa0df3c73d15d1",
     "56f82c68932f67dc6136050a36b3e9aab3a73a6b",
-    "perplexity ai:9b71c9cc0d0a4914"
+    "perplexity ai:9b71c9cc0d0a4914",
+    "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "b8a5b6c4bac0e9cc78120cb6baa1567bceab2a00",
+    "mistral ai:319d4bf67b17360d",
+    "nvidia ai:46c6c9e582aa4c5c",
+    "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "https://openai.com/index/global-post-election-report",
+    "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+    "nvidia ai:1368ed590bf6f8fa",
+    "mistral ai:67bc508191f31df9",
+    "cohere:ce2d30eec0dcb717",
+    "cohere:5f5ee4b6ff9992b3",
+    "perplexity ai:2bacc83b8fed84d3",
+    "perplexity ai:653beffec320576f"
   ],
   "seenAt": {
-    "xai:a12dd6a66dd51433": "2026-10-18T17:46:57.218Z",
     "nvidia ai:763d8f029a51a497": "2026-10-19T18:58:05.470Z",
     "09c6ed66cdab4e2162f30a6ad1493b4fd9f71589": "2026-10-19T18:58:05.470Z",
     "0b1e8b84bdaaccec8fd8f6adeda3c1b7cbd14074": "2026-10-19T18:58:05.470Z",
@@ -1373,7 +1384,20 @@
     "34104385af1790c267bfef0e8ba36acc2725abf0": "2026-12-17T16:15:07.312Z",
     "5c252f5b614833f1c4ac606264aa0df3c73d15d1": "2026-12-17T16:15:07.312Z",
     "56f82c68932f67dc6136050a36b3e9aab3a73a6b": "2026-12-17T16:15:07.312Z",
-    "perplexity ai:9b71c9cc0d0a4914": "2026-12-17T16:15:07.312Z"
+    "perplexity ai:9b71c9cc0d0a4914": "2026-12-17T16:15:07.312Z",
+    "https://huggingface.co/blog/allenai/molmo3-vllm": "2026-12-17T20:55:18.038Z",
+    "b8a5b6c4bac0e9cc78120cb6baa1567bceab2a00": "2026-12-17T20:55:18.038Z",
+    "mistral ai:319d4bf67b17360d": "2026-12-17T20:55:18.038Z",
+    "nvidia ai:46c6c9e582aa4c5c": "2026-12-17T20:55:18.038Z",
+    "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2": "2026-12-17T20:55:18.038Z",
+    "https://openai.com/index/global-post-election-report": "2026-12-17T20:55:18.038Z",
+    "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/": "2026-12-17T20:55:18.038Z",
+    "nvidia ai:1368ed590bf6f8fa": "2026-12-17T20:55:18.038Z",
+    "mistral ai:67bc508191f31df9": "2026-12-17T20:55:18.038Z",
+    "cohere:ce2d30eec0dcb717": "2026-12-17T20:55:18.038Z",
+    "cohere:5f5ee4b6ff9992b3": "2026-12-17T20:55:18.038Z",
+    "perplexity ai:2bacc83b8fed84d3": "2026-12-17T20:55:18.038Z",
+    "perplexity ai:653beffec320576f": "2026-12-17T20:55:18.038Z"
   },
-  "updatedAt": "2026-12-17T16:15:07.312Z"
+  "updatedAt": "2026-12-17T20:55:18.038Z"
 }
