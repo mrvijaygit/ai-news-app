@@ -717,7 +717,9 @@
     "perplexity ai:653beffec320576f",
     "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
     "mistral ai:d8a516e63bdee63b",
-    "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
+    "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "mistral ai:8303003b4a9970c1",
+    "https://huggingface.co/blog/qwen4-harness-adapters"
   ],
   "seenAt": {
     "nvidia ai:763d8f029a51a497": "2026-10-19T18:58:05.470Z",
@@ -1403,7 +1405,9 @@
     "perplexity ai:653beffec320576f": "2026-12-17T20:55:18.038Z",
     "https://huggingface.co/blog/nvidia/nemotron-decide-handoff": "2026-12-18T00:10:10.388Z",
     "mistral ai:d8a516e63bdee63b": "2026-12-18T00:10:10.388Z",
-    "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts": "2026-12-18T06:10:48.235Z"
+    "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts": "2026-12-18T06:10:48.235Z",
+    "mistral ai:8303003b4a9970c1": "2026-12-18T13:36:39.761Z",
+    "https://huggingface.co/blog/qwen4-harness-adapters": "2026-12-18T13:36:39.761Z"
   },
-  "updatedAt": "2026-12-18T06:10:48.235Z"
+  "updatedAt": "2026-12-18T13:36:39.761Z"
 }

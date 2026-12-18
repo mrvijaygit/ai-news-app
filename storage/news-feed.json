@@ -1,6 +1,24 @@
 {
   "items": [
     {
+      "id": "mistral ai:8303003b4a9970c1",
+      "title": "Mistral 5/",
+      "summary": "Mistral 5/",
+      "link": "https://mistral.ai/news/mistral-5/",
+      "source": "Mistral AI News",
+      "company": "Mistral AI",
+      "publishedAt": "2026-12-18T12:32:38.481Z"
+    },
+    {
+      "id": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "summary": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "source": "Hugging Face Blog",
+      "company": "Hugging Face",
+      "publishedAt": "2026-12-18T00:00:00.000Z"
+    },
+    {
       "id": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
       "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
       "summary": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
@@ -1781,25 +1799,7 @@
       "source": "Cohere Blog",
       "company": "Cohere",
       "publishedAt": "2026-11-27T00:00:00.000Z"
-    },
-    {
-      "id": "cohere:471549d53996c861",
-      "title": "How Llms Can Boost Legal Productivity With Accuracy And Privacy",
-      "summary": "How Llms Can Boost Legal Productivity With Accuracy And Privacy",
-      "link": "https://cohere.com/blog/how-llms-can-boost-legal-productivity-with-accuracy-and-privacy",
-      "source": "Cohere Blog",
-      "company": "Cohere",
-      "publishedAt": "2026-11-27T00:00:00.000Z"
-    },
-    {
-      "id": "cohere:494d16bf63c3b15f",
-      "title": "Mastering Language Model Adoption Five Key Areas For Enterprise Success",
-      "summary": "Mastering Language Model Adoption Five Key Areas For Enterprise Success",
-      "link": "https://cohere.com/blog/mastering-language-model-adoption-five-key-areas-for-enterprise-success",
-      "source": "Cohere Blog",
-      "company": "Cohere",
-      "publishedAt": "2026-11-27T00:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-18T06:10:48.237Z"
+  "updatedAt": "2026-12-18T13:36:39.763Z"
 }
