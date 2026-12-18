@@ -719,7 +719,14 @@
     "mistral ai:d8a516e63bdee63b",
     "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
     "mistral ai:8303003b4a9970c1",
-    "https://huggingface.co/blog/qwen4-harness-adapters"
+    "https://huggingface.co/blog/qwen4-harness-adapters",
+    "22181af5e9ee85ffd81190828796b88bce44778b",
+    "nvidia ai:870763928566e819",
+    "mistral ai:286ca2d56400801c",
+    "https://openai.com/index/how-we-built-intelligent-ui",
+    "https://openai.com/index/introducing-gpt-live-1-2",
+    "https://openai.com/index/market-beyond-your-means",
+    "perplexity ai:44f534225fd28650"
   ],
   "seenAt": {
     "nvidia ai:763d8f029a51a497": "2026-10-19T18:58:05.470Z",
@@ -1407,7 +1414,14 @@
     "mistral ai:d8a516e63bdee63b": "2026-12-18T00:10:10.388Z",
     "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts": "2026-12-18T06:10:48.235Z",
     "mistral ai:8303003b4a9970c1": "2026-12-18T13:36:39.761Z",
-    "https://huggingface.co/blog/qwen4-harness-adapters": "2026-12-18T13:36:39.761Z"
+    "https://huggingface.co/blog/qwen4-harness-adapters": "2026-12-18T13:36:39.761Z",
+    "22181af5e9ee85ffd81190828796b88bce44778b": "2026-12-18T18:36:58.961Z",
+    "nvidia ai:870763928566e819": "2026-12-18T18:36:58.961Z",
+    "mistral ai:286ca2d56400801c": "2026-12-18T18:36:58.961Z",
+    "https://openai.com/index/how-we-built-intelligent-ui": "2026-12-18T18:36:58.961Z",
+    "https://openai.com/index/introducing-gpt-live-1-2": "2026-12-18T18:36:58.961Z",
+    "https://openai.com/index/market-beyond-your-means": "2026-12-18T18:36:58.961Z",
+    "perplexity ai:44f534225fd28650": "2026-12-18T18:36:58.961Z"
   },
-  "updatedAt": "2026-12-18T13:36:39.761Z"
+  "updatedAt": "2026-12-18T18:36:58.961Z"
 }
