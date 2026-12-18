@@ -1,6 +1,33 @@
 {
   "items": [
     {
+      "id": "mistral ai:d8a516e63bdee63b",
+      "title": "Mistral 5/",
+      "summary": "Mistral 5/",
+      "link": "https://mistral.ai/news/mistral-5/",
+      "source": "Mistral AI News",
+      "company": "Mistral AI",
+      "publishedAt": "2026-12-17T21:37:44.857Z"
+    },
+    {
+      "id": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "summary": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "source": "Hugging Face Blog",
+      "company": "Hugging Face",
+      "publishedAt": "2026-12-17T22:51:03.000Z"
+    },
+    {
+      "id": "perplexity ai:69a1c78b7cb54b87",
+      "title": "News Nov 18, 2026 Work with teammates on mobile with voice mode Perplexity Max subscribers can call teammates to assign ",
+      "summary": "News Nov 18, 2026 Work with teammates on mobile with voice mode Perplexity Max subscribers can call teammates to assign",
+      "link": "https://www.perplexity.ai/hub/blog/work-with-teammates-on-mobile-with-voice-mode",
+      "source": "Perplexity Blog",
+      "company": "Perplexity AI",
+      "publishedAt": null
+    },
+    {
       "id": "https://openai.com/index/global-post-election-report",
       "title": "Global post-election report",
       "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
@@ -1772,34 +1799,7 @@
       "source": "Cohere Blog",
       "company": "Cohere",
       "publishedAt": "2026-11-27T00:00:00.000Z"
-    },
-    {
-      "id": "cohere:4c285f0ff1d50ab9",
-      "title": "How Enterprises Can Start Building Agentic Ai",
-      "summary": "How Enterprises Can Start Building Agentic Ai",
-      "link": "https://cohere.com/blog/how-enterprises-can-start-building-agentic-ai",
-      "source": "Cohere Blog",
-      "company": "Cohere",
-      "publishedAt": "2026-11-27T00:00:00.000Z"
-    },
-    {
-      "id": "cohere:57b3f4d7cdea6e8d",
-      "title": "Embeddings",
-      "summary": "Embeddings",
-      "link": "https://cohere.com/blog/embeddings",
-      "source": "Cohere Blog",
-      "company": "Cohere",
-      "publishedAt": "2026-11-27T00:00:00.000Z"
-    },
-    {
-      "id": "cohere:653382129d3951f7",
-      "title": "Embedding Models",
-      "summary": "Embedding Models",
-      "link": "https://cohere.com/blog/embedding-models",
-      "source": "Cohere Blog",
-      "company": "Cohere",
-      "publishedAt": "2026-11-27T00:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-17T20:55:18.041Z"
+  "updatedAt": "2026-12-18T00:10:10.390Z"
 }
