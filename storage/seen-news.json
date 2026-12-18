@@ -716,7 +716,8 @@
     "perplexity ai:2bacc83b8fed84d3",
     "perplexity ai:653beffec320576f",
     "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-    "mistral ai:d8a516e63bdee63b"
+    "mistral ai:d8a516e63bdee63b",
+    "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
   ],
   "seenAt": {
     "nvidia ai:763d8f029a51a497": "2026-10-19T18:58:05.470Z",
@@ -1401,7 +1402,8 @@
     "perplexity ai:2bacc83b8fed84d3": "2026-12-17T20:55:18.038Z",
     "perplexity ai:653beffec320576f": "2026-12-17T20:55:18.038Z",
     "https://huggingface.co/blog/nvidia/nemotron-decide-handoff": "2026-12-18T00:10:10.388Z",
-    "mistral ai:d8a516e63bdee63b": "2026-12-18T00:10:10.388Z"
+    "mistral ai:d8a516e63bdee63b": "2026-12-18T00:10:10.388Z",
+    "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts": "2026-12-18T06:10:48.235Z"
   },
-  "updatedAt": "2026-12-18T00:10:10.388Z"
+  "updatedAt": "2026-12-18T06:10:48.235Z"
 }

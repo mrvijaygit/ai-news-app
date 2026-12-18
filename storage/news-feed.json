@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "summary": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "source": "Hugging Face Blog",
+      "company": "Hugging Face",
+      "publishedAt": "2026-12-18T05:00:13.000Z"
+    },
+    {
       "id": "mistral ai:d8a516e63bdee63b",
       "title": "Mistral 5/",
       "summary": "Mistral 5/",
@@ -1790,16 +1799,7 @@
       "source": "Cohere Blog",
       "company": "Cohere",
       "publishedAt": "2026-11-27T00:00:00.000Z"
-    },
-    {
-      "id": "cohere:1d4a9bd7b4062f67",
-      "title": "Co Aws Llmu",
-      "summary": "Co Aws Llmu",
-      "link": "https://cohere.com/blog/co-aws-llmu",
-      "source": "Cohere Blog",
-      "company": "Cohere",
-      "publishedAt": "2026-11-27T00:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-18T00:10:10.390Z"
+  "updatedAt": "2026-12-18T06:10:48.237Z"
 }
