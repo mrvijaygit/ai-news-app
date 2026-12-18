@@ -34,11 +34,6 @@
     "366a5ccf11f5d57208fe454dcf8742287be296fe",
     "dfb8726af7d2549b3342f1b74cbc185b02fb8fc3",
     "nvidia ai:41d79a3d93d014c5",
-    "nvidia ai:763d8f029a51a497",
-    "09c6ed66cdab4e2162f30a6ad1493b4fd9f71589",
-    "0b1e8b84bdaaccec8fd8f6adeda3c1b7cbd14074",
-    "3be758421ce5b5c9a23f149082c2bc420bfa9905",
-    "02a1dd975b2fff9f32ce315def712a434de65bee",
     "caf8c9cd8fb47f7d05ebc18e6193092824fb5c28",
     "https://openai.com/index/low-resource-programming-languages",
     "https://huggingface.co/blog/hf-torchneuron",
@@ -726,14 +721,12 @@
     "https://openai.com/index/how-we-built-intelligent-ui",
     "https://openai.com/index/introducing-gpt-live-1-2",
     "https://openai.com/index/market-beyond-your-means",
-    "perplexity ai:44f534225fd28650"
+    "perplexity ai:44f534225fd28650",
+    "63888c8a5f1e6315bb63b13283b84e96881fbdb1",
+    "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+    "https://openai.com/index/human-oversight-of-ai-research"
   ],
   "seenAt": {
-    "nvidia ai:763d8f029a51a497": "2026-10-19T18:58:05.470Z",
-    "09c6ed66cdab4e2162f30a6ad1493b4fd9f71589": "2026-10-19T18:58:05.470Z",
-    "0b1e8b84bdaaccec8fd8f6adeda3c1b7cbd14074": "2026-10-19T18:58:05.470Z",
-    "3be758421ce5b5c9a23f149082c2bc420bfa9905": "2026-10-19T18:58:05.470Z",
-    "02a1dd975b2fff9f32ce315def712a434de65bee": "2026-10-19T18:58:05.470Z",
     "caf8c9cd8fb47f7d05ebc18e6193092824fb5c28": "2026-10-19T22:50:12.674Z",
     "https://openai.com/index/low-resource-programming-languages": "2026-10-19T22:50:12.674Z",
     "https://huggingface.co/blog/hf-torchneuron": "2026-10-19T22:50:12.674Z",
@@ -1421,7 +1414,10 @@
     "https://openai.com/index/how-we-built-intelligent-ui": "2026-12-18T18:36:58.961Z",
     "https://openai.com/index/introducing-gpt-live-1-2": "2026-12-18T18:36:58.961Z",
     "https://openai.com/index/market-beyond-your-means": "2026-12-18T18:36:58.961Z",
-    "perplexity ai:44f534225fd28650": "2026-12-18T18:36:58.961Z"
+    "perplexity ai:44f534225fd28650": "2026-12-18T18:36:58.961Z",
+    "63888c8a5f1e6315bb63b13283b84e96881fbdb1": "2026-12-18T22:37:07.100Z",
+    "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/": "2026-12-18T22:37:07.100Z",
+    "https://openai.com/index/human-oversight-of-ai-research": "2026-12-18T22:37:07.100Z"
   },
-  "updatedAt": "2026-12-18T18:36:58.961Z"
+  "updatedAt": "2026-12-18T22:37:07.100Z"
 }

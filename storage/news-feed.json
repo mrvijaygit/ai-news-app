@@ -1,6 +1,33 @@
 {
   "items": [
     {
+      "id": "https://openai.com/index/human-oversight-of-ai-research",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "link": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI News",
+      "company": "OpenAI",
+      "publishedAt": "2026-12-18T11:30:00.000Z"
+    },
+    {
+      "id": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google AI Blog",
+      "company": "Google AI / Gemini",
+      "publishedAt": "2026-12-18T16:00:00.000Z"
+    },
+    {
+      "id": "63888c8a5f1e6315bb63b13283b84e96881fbdb1",
+      "title": "Introducing GLM 5.4 on Amazon Bedrock",
+      "summary": "GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock. In this post, we show you how to try it on the Amazon Bedrock console, call it through APIs from Python, and connect it to OpenCode for...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+      "source": "AWS Machine Learning Blog",
+      "company": "AWS AI",
+      "publishedAt": "2026-12-18T19:10:24.000Z"
+    },
+    {
       "id": "https://openai.com/index/how-we-built-intelligent-ui",
       "title": "How we built Intelligent UI in ChatGPT",
       "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
@@ -1772,34 +1799,7 @@
       "source": "Cohere Blog",
       "company": "Cohere",
       "publishedAt": "2026-11-27T00:00:00.000Z"
-    },
-    {
-      "id": "cohere:2e0c617606b57c53",
-      "title": "The Cohere Platform Is Now Publicly Available 2",
-      "summary": "The Cohere Platform Is Now Publicly Available 2",
-      "link": "https://cohere.com/blog/the-cohere-platform-is-now-publicly-available-2",
-      "source": "Cohere Blog",
-      "company": "Cohere",
-      "publishedAt": "2026-11-27T00:00:00.000Z"
-    },
-    {
-      "id": "cohere:4a7ff2f77ebe1c4f",
-      "title": "Llm Use Cases P2",
-      "summary": "Llm Use Cases P2",
-      "link": "https://cohere.com/blog/llm-use-cases-p2",
-      "source": "Cohere Blog",
-      "company": "Cohere",
-      "publishedAt": "2026-11-27T00:00:00.000Z"
-    },
-    {
-      "id": "cohere:27f76db407dd1b89",
-      "title": "Generative Ai Future Or Present",
-      "summary": "Generative Ai Future Or Present",
-      "link": "https://cohere.com/blog/generative-ai-future-or-present",
-      "source": "Cohere Blog",
-      "company": "Cohere",
-      "publishedAt": "2026-11-27T00:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-18T18:36:58.964Z"
+  "updatedAt": "2026-12-18T22:37:07.103Z"
 }
