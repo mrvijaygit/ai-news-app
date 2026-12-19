@@ -1,6 +1,42 @@
 {
   "items": [
     {
+      "id": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "source": "OpenAI News",
+      "company": "OpenAI",
+      "publishedAt": "2026-12-18T00:00:00.000Z"
+    },
+    {
+      "id": "https://openai.com/business/customer-stories/qodo",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "link": "https://openai.com/business/customer-stories/qodo",
+      "source": "OpenAI News",
+      "company": "OpenAI",
+      "publishedAt": "2026-12-18T00:00:00.000Z"
+    },
+    {
+      "id": "https://openai.com/index/faster-inference-with-etched",
+      "title": "From better models to faster inference with Etched",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "link": "https://openai.com/index/faster-inference-with-etched",
+      "source": "OpenAI News",
+      "company": "OpenAI",
+      "publishedAt": "2026-12-18T00:00:00.000Z"
+    },
+    {
+      "id": "mistral ai:ca80728ae6058357",
+      "title": "Mistral 5/",
+      "summary": "Mistral 5/",
+      "link": "https://mistral.ai/news/mistral-5/",
+      "source": "Mistral AI News",
+      "company": "Mistral AI",
+      "publishedAt": "2026-12-18T23:03:48.260Z"
+    },
+    {
       "id": "https://openai.com/index/human-oversight-of-ai-research",
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
       "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
@@ -1763,43 +1799,7 @@
       "source": "xAI Blog",
       "company": "xAI",
       "publishedAt": null
-    },
-    {
-      "id": "xai:9689f95a1df38884",
-      "title": "Grok-1.5 Vision Preview",
-      "summary": "Connecting the digital and physical worlds with our first multimodal model.",
-      "link": "https://x.ai/news/grok-1.5v",
-      "source": "xAI Blog",
-      "company": "xAI",
-      "publishedAt": null
-    },
-    {
-      "id": "xai:f58ce5a98926f521",
-      "title": "Announcing Grok-1.5",
-      "summary": "Grok-1.5 comes with improved reasoning capabilities and a context length of 128,000 tokens. Available on 𝕏 soon.",
-      "link": "https://x.ai/news/grok-1.5",
-      "source": "xAI Blog",
-      "company": "xAI",
-      "publishedAt": null
-    },
-    {
-      "id": "xai:eb3235d954e50c16",
-      "title": "Open Release of Grok-1",
-      "summary": "We are releasing the weights and architecture of our 314 billion parameter Mixture-of-Experts model Grok-1.",
-      "link": "https://x.ai/news/grok-os",
-      "source": "xAI Blog",
-      "company": "xAI",
-      "publishedAt": null
-    },
-    {
-      "id": "cohere:aaefb6cd4779b84f",
-      "title": "Video Intelligence Preview",
-      "summary": "Video Intelligence Preview",
-      "link": "https://cohere.com/blog/video-intelligence-preview",
-      "source": "Cohere Blog",
-      "company": "Cohere",
-      "publishedAt": "2026-11-27T00:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-18T22:37:07.103Z"
+  "updatedAt": "2026-12-19T01:52:18.296Z"
 }

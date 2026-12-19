@@ -34,11 +34,6 @@
     "366a5ccf11f5d57208fe454dcf8742287be296fe",
     "dfb8726af7d2549b3342f1b74cbc185b02fb8fc3",
     "nvidia ai:41d79a3d93d014c5",
-    "caf8c9cd8fb47f7d05ebc18e6193092824fb5c28",
-    "https://openai.com/index/low-resource-programming-languages",
-    "https://huggingface.co/blog/hf-torchneuron",
-    "xai:95ae173e613df0d0",
-    "a1099e0a38a56e4f447d2dfcf2f10f2a8cdb2b50",
     "https://huggingface.co/blog/anylanguagemodel-1-0",
     "perplexity ai:5baa701118b2de26",
     "https://huggingface.co/blog/nvidia/cosmos3-h-dreams",
@@ -724,14 +719,13 @@
     "perplexity ai:44f534225fd28650",
     "63888c8a5f1e6315bb63b13283b84e96881fbdb1",
     "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-    "https://openai.com/index/human-oversight-of-ai-research"
+    "https://openai.com/index/human-oversight-of-ai-research",
+    "mistral ai:ca80728ae6058357",
+    "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "https://openai.com/business/customer-stories/qodo",
+    "https://openai.com/index/faster-inference-with-etched"
   ],
   "seenAt": {
-    "caf8c9cd8fb47f7d05ebc18e6193092824fb5c28": "2026-10-19T22:50:12.674Z",
-    "https://openai.com/index/low-resource-programming-languages": "2026-10-19T22:50:12.674Z",
-    "https://huggingface.co/blog/hf-torchneuron": "2026-10-19T22:50:12.674Z",
-    "xai:95ae173e613df0d0": "2026-10-19T22:50:12.674Z",
-    "a1099e0a38a56e4f447d2dfcf2f10f2a8cdb2b50": "2026-10-20T01:32:01.460Z",
     "https://huggingface.co/blog/anylanguagemodel-1-0": "2026-10-20T13:17:24.068Z",
     "perplexity ai:5baa701118b2de26": "2026-10-20T13:17:24.068Z",
     "https://huggingface.co/blog/nvidia/cosmos3-h-dreams": "2026-10-20T18:18:07.797Z",
@@ -1417,7 +1411,11 @@
     "perplexity ai:44f534225fd28650": "2026-12-18T18:36:58.961Z",
     "63888c8a5f1e6315bb63b13283b84e96881fbdb1": "2026-12-18T22:37:07.100Z",
     "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/": "2026-12-18T22:37:07.100Z",
-    "https://openai.com/index/human-oversight-of-ai-research": "2026-12-18T22:37:07.100Z"
+    "https://openai.com/index/human-oversight-of-ai-research": "2026-12-18T22:37:07.100Z",
+    "mistral ai:ca80728ae6058357": "2026-12-19T01:52:18.293Z",
+    "https://openai.com/business/customer-stories/abundance-wealth-counselors": "2026-12-19T01:52:18.293Z",
+    "https://openai.com/business/customer-stories/qodo": "2026-12-19T01:52:18.293Z",
+    "https://openai.com/index/faster-inference-with-etched": "2026-12-19T01:52:18.293Z"
   },
-  "updatedAt": "2026-12-18T22:37:07.100Z"
+  "updatedAt": "2026-12-19T01:52:18.293Z"
 }
