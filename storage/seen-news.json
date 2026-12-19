@@ -34,8 +34,6 @@
     "366a5ccf11f5d57208fe454dcf8742287be296fe",
     "dfb8726af7d2549b3342f1b74cbc185b02fb8fc3",
     "nvidia ai:41d79a3d93d014c5",
-    "https://huggingface.co/blog/anylanguagemodel-1-0",
-    "perplexity ai:5baa701118b2de26",
     "https://huggingface.co/blog/nvidia/cosmos3-h-dreams",
     "47fdf366d1959d8569ea858c6045c42e45b756f5",
     "4732e547b3ba87197c5a5faf5d2f273ac726daf1",
@@ -726,8 +724,6 @@
     "https://openai.com/index/faster-inference-with-etched"
   ],
   "seenAt": {
-    "https://huggingface.co/blog/anylanguagemodel-1-0": "2026-10-20T13:17:24.068Z",
-    "perplexity ai:5baa701118b2de26": "2026-10-20T13:17:24.068Z",
     "https://huggingface.co/blog/nvidia/cosmos3-h-dreams": "2026-10-20T18:18:07.797Z",
     "47fdf366d1959d8569ea858c6045c42e45b756f5": "2026-10-20T18:18:07.797Z",
     "4732e547b3ba87197c5a5faf5d2f273ac726daf1": "2026-10-20T18:18:07.797Z",
