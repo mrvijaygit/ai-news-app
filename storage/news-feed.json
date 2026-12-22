@@ -1,6 +1,60 @@
 {
   "items": [
     {
+      "id": "https://openai.com/index/chatgpt-financial-services-updates",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "link": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI News",
+      "company": "OpenAI",
+      "publishedAt": "2026-12-22T19:00:00.000Z"
+    },
+    {
+      "id": "mistral ai:382b260c5f47b12a",
+      "title": "Mistral Discovery/",
+      "summary": "Mistral Discovery/",
+      "link": "https://mistral.ai/news/mistral-discovery/",
+      "source": "Mistral AI News",
+      "company": "Mistral AI",
+      "publishedAt": "2026-12-22T15:32:44.845Z"
+    },
+    {
+      "id": "mistral ai:510ce8d1796cdae0",
+      "title": "Mistral 5/",
+      "summary": "Mistral 5/",
+      "link": "https://mistral.ai/news/mistral-5/",
+      "source": "Mistral AI News",
+      "company": "Mistral AI",
+      "publishedAt": "2026-12-21T08:56:37.485Z"
+    },
+    {
+      "id": "e4018eeac353e82a4fc4e83ebef2ac1c030d3520",
+      "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
+      "summary": "Code LLMs do well on languages common in public data and poorly on those that aren't. This post covers a joint AWS and SAP engagement that post-trained Amazon Nova 2 Lite for ABAP and the SAP Ariba codebase using a...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/",
+      "source": "AWS Machine Learning Blog",
+      "company": "AWS AI",
+      "publishedAt": "2026-12-22T19:42:53.000Z"
+    },
+    {
+      "id": "6e8b3b59873c4d5a895d8626c98bcd10d7c7daf1",
+      "title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey",
+      "summary": "Learn how in-house legal teams can use the Harvey Legal AI connector in AWS Quick to get cited responses from Harvey Vaults and research knowledge sources, and combine them with business data. We walk through two...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/",
+      "source": "AWS Machine Learning Blog",
+      "company": "AWS AI",
+      "publishedAt": "2026-12-22T19:38:45.000Z"
+    },
+    {
+      "id": "0cbe085791fbf9eef9736b28baccb2c138a030f4",
+      "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
+      "summary": "The migrating-evaluators-to-agentcore skill in Agent Toolkit for AWS migrates your existing custom evaluators to Amazon Bedrock AgentCore Evaluations. It maps each evaluator to a deployment path, generates handlers,...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning Blog",
+      "company": "AWS AI",
+      "publishedAt": "2026-12-22T16:48:34.000Z"
+    },
+    {
       "id": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
       "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
       "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
@@ -1745,61 +1799,7 @@
       "source": "NVIDIA Technical Blog",
       "company": "NVIDIA AI",
       "publishedAt": "2026-11-30T17:00:00.000Z"
-    },
-    {
-      "id": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "title": "State of Open Source on Hugging Face: Fall 2026",
-      "summary": "State of Open Source on Hugging Face: Fall 2026",
-      "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "source": "Hugging Face Blog",
-      "company": "Hugging Face",
-      "publishedAt": "2026-11-30T22:15:02.000Z"
-    },
-    {
-      "id": "https://huggingface.co/blog/allenai/olmicro",
-      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "summary": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "link": "https://huggingface.co/blog/allenai/olmicro",
-      "source": "Hugging Face Blog",
-      "company": "Hugging Face",
-      "publishedAt": "2026-11-30T16:17:39.000Z"
-    },
-    {
-      "id": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "summary": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "source": "Hugging Face Blog",
-      "company": "Hugging Face",
-      "publishedAt": "2026-11-30T15:10:01.000Z"
-    },
-    {
-      "id": "xai:17d1f2e71fcd19b0",
-      "title": "Using Grok Bot to detect and respond to incidents",
-      "summary": "IncidentWatch spots ticket spikes before internal alerts fire. IncidentSweep clears the related backlog in an approved batch.",
-      "link": "https://x.ai/news/incident-sweep",
-      "source": "xAI Blog",
-      "company": "xAI",
-      "publishedAt": null
-    },
-    {
-      "id": "xai:f71d88029bf9681b",
-      "title": "Memory in Grok Build",
-      "summary": "Grok Build now carries conventions, decisions, and project facts from one session to the next. Notes are written in the background as you work and read back when you return to the project.",
-      "link": "https://x.ai/news/grok-build-memory",
-      "source": "xAI Blog",
-      "company": "xAI",
-      "publishedAt": null
-    },
-    {
-      "id": "xai:03b62e9ad296bc89",
-      "title": "Grok goes Global with KSA",
-      "summary": "Announcing Our Landmark Partnership with Saudi Arabia and HUMAIN",
-      "link": "https://x.ai/news/grok-goes-global",
-      "source": "xAI Blog",
-      "company": "xAI",
-      "publishedAt": null
     }
   ],
-  "updatedAt": "2026-12-22T05:26:14.958Z"
+  "updatedAt": "2026-12-22T20:10:39.948Z"
 }
