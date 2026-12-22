@@ -1,6 +1,24 @@
 {
   "items": [
     {
+      "id": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "source": "OpenAI News",
+      "company": "OpenAI",
+      "publishedAt": "2026-12-21T00:00:00.000Z"
+    },
+    {
+      "id": "perplexity ai:e93bf906a04293f6",
+      "title": "Dec 21, 2026 The Executive Assistant Teammate to end the year strong Keep year-end deals moving, track budget decisions,",
+      "summary": "Dec 21, 2026 The Executive Assistant Teammate to end the year strong Keep year-end deals moving, track budget decisions,",
+      "link": "https://www.perplexity.ai/hub/blog/give-the-executive-assistant-teammate-the-holiday-shift",
+      "source": "Perplexity Blog",
+      "company": "Perplexity AI",
+      "publishedAt": "2026-12-21T00:00:00.000Z"
+    },
+    {
       "id": "https://openai.com/index/voyager",
       "title": "Introducing OpenAI Voyager",
       "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
@@ -1781,25 +1799,7 @@
       "source": "xAI Blog",
       "company": "xAI",
       "publishedAt": null
-    },
-    {
-      "id": "xai:cb89379e9df365fb",
-      "title": "Grok 4.1",
-      "summary": "Grok 4.1 is now available to all users on grok.com, 𝕏, and the iOS and Android apps. It is rolling out immediately in Auto mode and can be selected explicitly as “Grok 4.1” in the model picker.",
-      "link": "https://x.ai/news/grok-4-1",
-      "source": "xAI Blog",
-      "company": "xAI",
-      "publishedAt": null
-    },
-    {
-      "id": "xai:792ef6ba62d36e10",
-      "title": "Expanding xAI for Government with GSA OneGov",
-      "summary": "Expanding ‘xAI For Government’ with more accessible AI tools for the Federal Government",
-      "link": "https://x.ai/news/onegov",
-      "source": "xAI Blog",
-      "company": "xAI",
-      "publishedAt": null
     }
   ],
-  "updatedAt": "2026-12-21T23:25:55.651Z"
+  "updatedAt": "2026-12-22T05:26:14.958Z"
 }
