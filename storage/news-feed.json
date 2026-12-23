@@ -1,6 +1,42 @@
 {
   "items": [
     {
+      "id": "https://openai.com/index/animating-worlds",
+      "title": "Animating worlds",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "link": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI News",
+      "company": "OpenAI",
+      "publishedAt": "2026-12-23T00:00:00.000Z"
+    },
+    {
+      "id": "mistral ai:f1905556da02567e",
+      "title": "Mistral Discovery/",
+      "summary": "Mistral Discovery/",
+      "link": "https://mistral.ai/news/mistral-discovery/",
+      "source": "Mistral AI News",
+      "company": "Mistral AI",
+      "publishedAt": "2026-12-23T17:17:29.731Z"
+    },
+    {
+      "id": "ae039921a6b38b3a66b537ca2038c918b3e9bbe6",
+      "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
+      "summary": "BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat. Upload a file or pick one from a connected account, approve a...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
+      "source": "AWS Machine Learning Blog",
+      "company": "AWS AI",
+      "publishedAt": "2026-12-23T16:21:50.000Z"
+    },
+    {
+      "id": "perplexity ai:3e2b695dd8c8ea12",
+      "title": "Dec 23, 2026 How Perplexity made sessions faster Perplexity engineers and Teammates cut in-app session loads on web with",
+      "summary": "Dec 23, 2026 How Perplexity made sessions faster Perplexity engineers and Teammates cut in-app session loads on web with",
+      "link": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
+      "source": "Perplexity Blog",
+      "company": "Perplexity AI",
+      "publishedAt": "2026-12-23T00:00:00.000Z"
+    },
+    {
       "id": "mistral ai:b10115edd1937ff0",
       "title": "Mistral Discovery/",
       "summary": "Mistral Discovery/",
@@ -1763,43 +1799,7 @@
       "source": "NVIDIA Technical Blog",
       "company": "NVIDIA AI",
       "publishedAt": "2026-12-01T19:00:00.000Z"
-    },
-    {
-      "id": "https://huggingface.co/blog/allenai/dr-tulu2",
-      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-      "summary": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-      "link": "https://huggingface.co/blog/allenai/dr-tulu2",
-      "source": "Hugging Face Blog",
-      "company": "Hugging Face",
-      "publishedAt": "2026-12-01T15:56:55.000Z"
-    },
-    {
-      "id": "mistral ai:42b633acc6d9e931",
-      "title": "Mistral Multimodal Embed/",
-      "summary": "Mistral Multimodal Embed/",
-      "link": "https://mistral.ai/news/mistral-multimodal-embed/",
-      "source": "Mistral AI News",
-      "company": "Mistral AI",
-      "publishedAt": "2026-11-30T15:33:28.596Z"
-    },
-    {
-      "id": "https://openai.com/business/customer-stories/netomi-2026",
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-      "link": "https://openai.com/business/customer-stories/netomi-2026",
-      "source": "OpenAI News",
-      "company": "OpenAI",
-      "publishedAt": "2026-11-30T08:00:00.000Z"
-    },
-    {
-      "id": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-      "title": "How agents are reshaping software engineering",
-      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-      "source": "Google AI Blog",
-      "company": "Google AI / Gemini",
-      "publishedAt": "2026-11-30T17:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-23T00:59:24.355Z"
+  "updatedAt": "2026-12-23T21:01:46.339Z"
 }
