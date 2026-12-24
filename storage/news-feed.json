@@ -1,6 +1,33 @@
 {
   "items": [
     {
+      "id": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "title": "A sonnet for another machine: a report of surprising agent behavior in EIM-1",
+      "summary": "An investigation into unexpected creative and social behaviors in teams of AI agents.",
+      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source": "OpenAI News",
+      "company": "OpenAI",
+      "publishedAt": "2026-12-23T00:00:00.000Z"
+    },
+    {
+      "id": "d2b1ee129f23d5b8f96626300f1e9ac290adc6ec",
+      "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+      "summary": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning Blog",
+      "company": "AWS AI",
+      "publishedAt": "2026-12-24T01:38:04.000Z"
+    },
+    {
+      "id": "c7317fdd04e692e5e911db87d387b3f54afe5bcd",
+      "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+      "summary": "A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a personal \"second brain\" that runs on your calendar and email and...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
+      "source": "AWS Machine Learning Blog",
+      "company": "AWS AI",
+      "publishedAt": "2026-12-23T21:52:19.000Z"
+    },
+    {
       "id": "https://openai.com/index/animating-worlds",
       "title": "Animating worlds",
       "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
@@ -1772,34 +1799,7 @@
       "source": "NVIDIA Technical Blog",
       "company": "NVIDIA AI",
       "publishedAt": "2026-12-01T19:58:05.000Z"
-    },
-    {
-      "id": "nvidia ai:baa77896014c3964",
-      "title": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
-      "summary": "Full-stack platform expands AI computing capacity beyond Earth and accelerates satellite-to-insight workflows that help protect our planet. The global space... Full-stack platform expands AI computing capacity beyond...",
-      "link": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/",
-      "source": "NVIDIA Technical Blog",
-      "company": "NVIDIA AI",
-      "publishedAt": "2026-12-01T19:40:00.000Z"
-    },
-    {
-      "id": "nvidia ai:77f4267b10fd3b01",
-      "title": "NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks",
-      "summary": "Cellular networks continuously exchange radio signals with devices. Those signals also reflect off vehicles, buildings, and moving objects. Integrated sensing... Cellular networks continuously exchange radio signals...",
-      "link": "https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks/",
-      "source": "NVIDIA Technical Blog",
-      "company": "NVIDIA AI",
-      "publishedAt": "2026-12-01T19:00:00.000Z"
-    },
-    {
-      "id": "nvidia ai:1370788461841f3d",
-      "title": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
-      "summary": "To do useful work, AI agents need access to company knowledge and the tools to act on it. Proprietary data distributed across enterprise applications,... To do useful work, AI agents need access to company knowledge and...",
-      "link": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/",
-      "source": "NVIDIA Technical Blog",
-      "company": "NVIDIA AI",
-      "publishedAt": "2026-12-01T19:00:00.000Z"
     }
   ],
-  "updatedAt": "2026-12-23T21:01:46.339Z"
+  "updatedAt": "2026-12-24T02:12:07.800Z"
 }

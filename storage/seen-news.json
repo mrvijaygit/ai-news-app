@@ -682,7 +682,10 @@
     "mistral ai:f1905556da02567e",
     "ae039921a6b38b3a66b537ca2038c918b3e9bbe6",
     "https://openai.com/index/animating-worlds",
-    "perplexity ai:3e2b695dd8c8ea12"
+    "perplexity ai:3e2b695dd8c8ea12",
+    "d2b1ee129f23d5b8f96626300f1e9ac290adc6ec",
+    "c7317fdd04e692e5e911db87d387b3f54afe5bcd",
+    "https://openai.com/index/surprising-agent-behavior-in-eim1"
   ],
   "seenAt": {
     "xai:3ab5a13705050098": "2026-10-26T03:03:00.456Z",
@@ -1333,7 +1336,10 @@
     "mistral ai:f1905556da02567e": "2026-12-23T21:01:46.337Z",
     "ae039921a6b38b3a66b537ca2038c918b3e9bbe6": "2026-12-23T21:01:46.337Z",
     "https://openai.com/index/animating-worlds": "2026-12-23T21:01:46.337Z",
-    "perplexity ai:3e2b695dd8c8ea12": "2026-12-23T21:01:46.337Z"
+    "perplexity ai:3e2b695dd8c8ea12": "2026-12-23T21:01:46.337Z",
+    "d2b1ee129f23d5b8f96626300f1e9ac290adc6ec": "2026-12-24T02:12:07.799Z",
+    "c7317fdd04e692e5e911db87d387b3f54afe5bcd": "2026-12-24T02:12:07.799Z",
+    "https://openai.com/index/surprising-agent-behavior-in-eim1": "2026-12-24T02:12:07.799Z"
   },
-  "updatedAt": "2026-12-23T21:01:46.337Z"
+  "updatedAt": "2026-12-24T02:12:07.799Z"
 }
