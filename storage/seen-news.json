@@ -34,9 +34,6 @@
     "366a5ccf11f5d57208fe454dcf8742287be296fe",
     "dfb8726af7d2549b3342f1b74cbc185b02fb8fc3",
     "nvidia ai:41d79a3d93d014c5",
-    "https://openai.com/index/greptile-code-review-codex-astra",
-    "https://openai.com/index/building-scientific-understanding-with-academic-communities",
-    "https://openai.com/index/gpt-6-1-sol-coderabbit-code-security",
     "https://huggingface.co/blog/LiquidAI/lfm3",
     "4fef4e2052ceafe5be77506f74414eb6efbd5cd7",
     "nvidia ai:307aa7818a0e30ff",
@@ -680,9 +677,6 @@
     "https://openai.com/index/surprising-agent-behavior-in-eim1"
   ],
   "seenAt": {
-    "https://openai.com/index/greptile-code-review-codex-astra": "2026-10-27T01:04:50.304Z",
-    "https://openai.com/index/building-scientific-understanding-with-academic-communities": "2026-10-27T01:04:50.304Z",
-    "https://openai.com/index/gpt-6-1-sol-coderabbit-code-security": "2026-10-27T01:04:50.304Z",
     "https://huggingface.co/blog/LiquidAI/lfm3": "2026-10-27T19:12:09.007Z",
     "4fef4e2052ceafe5be77506f74414eb6efbd5cd7": "2026-10-27T19:12:09.007Z",
     "nvidia ai:307aa7818a0e30ff": "2026-10-27T19:12:09.007Z",
