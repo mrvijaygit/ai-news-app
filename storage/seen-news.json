@@ -34,7 +34,6 @@
     "366a5ccf11f5d57208fe454dcf8742287be296fe",
     "dfb8726af7d2549b3342f1b74cbc185b02fb8fc3",
     "nvidia ai:41d79a3d93d014c5",
-    "xai:16c4cffc8f18376e",
     "mistral ai:14cd2220bb25c90f",
     "mistral ai:8ff5f9f91b97319b",
     "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1",
@@ -654,7 +653,6 @@
     "https://openai.com/index/surprising-agent-behavior-in-eim1"
   ],
   "seenAt": {
-    "xai:16c4cffc8f18376e": "2026-10-29T01:30:05.461Z",
     "mistral ai:14cd2220bb25c90f": "2026-10-29T15:03:23.552Z",
     "mistral ai:8ff5f9f91b97319b": "2026-10-29T15:03:23.552Z",
     "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1": "2026-10-29T15:03:23.552Z",
