@@ -1,6 +1,69 @@
 {
   "items": [
     {
+      "id": "aebeae7c3ff6ef67e839929da8c8ff87fcdf28a5",
+      "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+      "summary": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed,...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning Blog",
+      "company": "AWS AI",
+      "publishedAt": "2026-12-28T18:05:17.000Z"
+    },
+    {
+      "id": "c12ad4cab0d4df674a3a43c01495e2e58ae33d59",
+      "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+      "summary": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+      "source": "AWS Machine Learning Blog",
+      "company": "AWS AI",
+      "publishedAt": "2026-12-28T17:08:11.000Z"
+    },
+    {
+      "id": "31e0c91479e54bf1b6601c502e423e77f7c7cd9d",
+      "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+      "summary": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build...",
+      "link": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+      "source": "AWS Machine Learning Blog",
+      "company": "AWS AI",
+      "publishedAt": "2026-12-28T16:30:45.000Z"
+    },
+    {
+      "id": "perplexity ai:74844bf32c02f50e",
+      "title": "Improving the Perplexity Search API",
+      "summary": "Our fastest and most accurate web search API yet, pushing the frontier across quality, latency, and cost.",
+      "link": "https://www.perplexity.ai/hub/blog/improving-perplexity-search-api",
+      "source": "Perplexity Blog",
+      "company": "Perplexity AI",
+      "publishedAt": null
+    },
+    {
+      "id": "perplexity ai:069d358926277d5b",
+      "title": "Introducing Perplexity for Engineering",
+      "summary": "A coding agent that switches frontier models mid-task, runs on any machine, and keeps working after the laptop closes.",
+      "link": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+      "source": "Perplexity Blog",
+      "company": "Perplexity AI",
+      "publishedAt": null
+    },
+    {
+      "id": "perplexity ai:e630476b749cd760",
+      "title": "Perplexity Academy: Practical AI skills, a few minutes at a time",
+      "summary": "Free two- to four-minute courses on plugins, skills, automations, and more, each with a video and a written module.",
+      "link": "https://www.perplexity.ai/hub/blog/perplexity-academy-practical-ai-skills-a-few-minutes-at-a-time",
+      "source": "Perplexity Blog",
+      "company": "Perplexity AI",
+      "publishedAt": null
+    },
+    {
+      "id": "perplexity ai:06d7718d1b31e1e4",
+      "title": "Introducing Code Mode in the Agent API",
+      "summary": "Code Mode in the Agent API replaces tool-call round-trips with one parallel script, raising WANDR scores at lower cost.",
+      "link": "https://www.perplexity.ai/hub/blog/introducing-code-mode-in-the-agent-api",
+      "source": "Perplexity Blog",
+      "company": "Perplexity AI",
+      "publishedAt": null
+    },
+    {
       "id": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "title": "A sonnet for another machine: a report of surprising agent behavior in EIM-1",
       "summary": "An investigation into unexpected creative and social behaviors in teams of AI agents.",
@@ -1736,70 +1799,7 @@
       "source": "NVIDIA Technical Blog",
       "company": "NVIDIA AI",
       "publishedAt": "2026-12-02T17:00:00.000Z"
-    },
-    {
-      "id": "nvidia ai:8ea92a0f1b9c0668",
-      "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
-      "summary": "Designed for low-latency AI inference, the language processing units (LPUs) within NVIDIA Groq 3 LPX offer a new approach to quantum error correction decoding.... Designed for low-latency AI inference, the language...",
-      "link": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/",
-      "source": "NVIDIA Technical Blog",
-      "company": "NVIDIA AI",
-      "publishedAt": "2026-12-02T15:10:00.000Z"
-    },
-    {
-      "id": "https://huggingface.co/blog/allenai/molmo3",
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "summary": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "link": "https://huggingface.co/blog/allenai/molmo3",
-      "source": "Hugging Face Blog",
-      "company": "Hugging Face",
-      "publishedAt": "2026-12-03T15:55:32.000Z"
-    },
-    {
-      "id": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "summary": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-      "source": "Hugging Face Blog",
-      "company": "Hugging Face",
-      "publishedAt": "2026-12-03T05:01:31.000Z"
-    },
-    {
-      "id": "perplexity ai:9c487ea7a6034d5d",
-      "title": "News Dec 2, 2026 How Perplexity defended against an autonomous AI attacker Perplexity detected and contained an autonomo",
-      "summary": "News Dec 2, 2026 How Perplexity defended against an autonomous AI attacker Perplexity detected and contained an autonomo",
-      "link": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
-      "source": "Perplexity Blog",
-      "company": "Perplexity AI",
-      "publishedAt": null
-    },
-    {
-      "id": "perplexity ai:f5ed71f37d053b86",
-      "title": "Dec 2, 2026 AI tokens explained: the cost of every AI prompt Learn what AI tokens are, how models count and price text a",
-      "summary": "Dec 2, 2026 AI tokens explained: the cost of every AI prompt Learn what AI tokens are, how models count and price text a",
-      "link": "https://www.perplexity.ai/hub/blog/ai-tokens",
-      "source": "Perplexity Blog",
-      "company": "Perplexity AI",
-      "publishedAt": "2026-12-02T00:00:00.000Z"
-    },
-    {
-      "id": "mistral ai:c377c3785d287a7c",
-      "title": "Mistral Multimodal Embed/",
-      "summary": "Mistral Multimodal Embed/",
-      "link": "https://mistral.ai/news/mistral-multimodal-embed/",
-      "source": "Mistral AI News",
-      "company": "Mistral AI",
-      "publishedAt": "2026-12-02T12:29:24.990Z"
-    },
-    {
-      "id": "nvidia ai:4def7f296e203c4c",
-      "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
-      "summary": "Agentic AI is now doing real work across business functions, from coding agents that have transformed software engineering to agents that conduct deep research,... Agentic AI is now doing real work across business...",
-      "link": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/",
-      "source": "NVIDIA Technical Blog",
-      "company": "NVIDIA AI",
-      "publishedAt": "2026-12-01T19:58:05.000Z"
     }
   ],
-  "updatedAt": "2026-12-24T02:12:07.800Z"
+  "updatedAt": "2026-12-28T23:37:41.904Z"
 }
